@@ -1,0 +1,21 @@
+
+        .section-banner-wrap-block[only_ai_blog] .layout{width:90%;}
+        .section-banner-wrap-block[only_ai_blog] img.blog-banner-img{width: 100%;}
+        .section-banner-wrap-block[only_ai_blog] img.blog-banner-img.hidden{display: none;}
+        .section-banner-wrap-block[only_ai_blog] {background-color: var(--bs-theme-color);}
+        .section-banner-wrap-block[only_ai_blog]  .banner-info{padding: 50px 0;text-align: center;}
+        .section-banner-wrap-block[only_ai_blog]  .banner-info .title{color: #fff;font-size: 40px;font-weight: 700;margin: 0 0 10px;position: relative;top:auto;left:auto;transform:none;padding:0;}
+        .section-banner-wrap-block[only_ai_blog]  .banner-info .breadcrumb-nav{text-align: center;}
+        .section-banner-wrap-block[only_ai_blog]  .banner-info .breadcrumb-nav a{color: #fff;}
+        .section-banner-wrap-block[only_ai_blog]  .banner-info .breadcrumb-nav li{display: inline-block;color: #fff;font-size: 16px;}
+        .section-banner-wrap-block[only_ai_blog]  .banner-info .breadcrumb-nav li+li::before{content: '-';display: inline-block;margin: 0 2px;transform: translateY(-2px);}
+        .section-banner-wrap-block[only_ai_blog]:not(.hasbanner) .banner-info h1{padding:0;}
+
+        @media  only screen and (max-width: 1180px) {
+            .section-banner-wrap-block[only_ai_blog] .banner-info .title{font-size: 32px;}
+        }
+        @media  only screen and (max-width: 992px) {
+            .section-banner-wrap-block[only_ai_blog] .banner-info .title{font-size: 24px;}
+            .section-banner-wrap-block[only_ai_blog] .banner-info .breadcrumb-nav li{font-size: 14px;}
+        }
+    

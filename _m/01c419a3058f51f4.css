@@ -1,0 +1,190 @@
+
+    .aicc_container {
+        font-family: 'Segoe UI', Arial, sans-serif;
+        color: #333;
+        line-height: 1.6;
+        max-width: 100%;
+        margin: 0 auto;
+        background: #fff;
+    }
+
+    .aicc_section {
+        padding: 20px 0;
+        border-bottom: 1px solid #eee;
+    }
+
+    .aicc_title_wrapper {
+        display: flex;
+        align-items: center;
+        margin-bottom: 20px;
+        border-left: 5px solid #e31e24;
+        padding-left: 15px;
+    }
+
+    .aicc_h2 {
+        color: #e31e24;
+        font-size: 24px;
+        margin: 0;
+        text-transform: uppercase;
+        letter-spacing: 1px;
+    }
+
+    .aicc_specs_grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+        gap: 15px;
+        padding: 10px 0;
+    }
+
+    .aicc_spec_item {
+        display: flex;
+        background: #f9f9f9;
+        border-radius: 4px;
+        overflow: hidden;
+        border: 1px solid #f0f0f0;
+    }
+
+    .aicc_spec_label {
+        background: #e31e24;
+        color: #fff;
+        padding: 10px 15px;
+        font-weight: bold;
+        min-width: 140px;
+        width: 40%;
+        font-size: 14px;
+        display: flex;
+        align-items: center;
+    }
+
+    .aicc_spec_value {
+        padding: 10px 15px;
+        background: #fff;
+        flex: 1;
+        font-size: 14px;
+        display: flex;
+        align-items: center;
+    }
+
+    .aicc_image_gallery {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 20px;
+        justify-content: flex-start;
+        margin: 25px 0;
+    }
+
+    .aicc_img_box {
+        flex: 0 1 auto;
+        border: 1px solid #ddd;
+        box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        padding: 5px;
+        background: #fff;
+        transition: transform 0.3s ease;
+    }
+
+    .aicc_img_box:hover {
+        transform: translateY(-5px);
+    }
+
+    .aicc_img_box img {
+        display: block;
+        max-width: 100%;
+        height: auto;
+        object-fit: contain;
+    }
+
+    .aicc_description {
+        padding: 20px 0;
+        font-size: 16px;
+        color: #444;
+    }
+
+    .aicc_feature_list {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+        gap: 20px;
+        margin-top: 20px;
+    }
+
+    .aicc_feature_card {
+        padding: 20px;
+        border: 1px solid #eee;
+        border-radius: 8px;
+        background: #fff;
+        position: relative;
+    }
+
+    .aicc_icon_box {
+        width: 40px;
+        height: 40px;
+        background: #e31e24;
+        color: #fff;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        border-radius: 50%;
+        margin-bottom: 15px;
+        font-weight: bold;
+    }
+
+    .aicc_feature_card b {
+        color: #e31e24;
+        display: block;
+        margin-bottom: 10px;
+        font-size: 18px;
+    }
+
+    .aicc_faq_section {
+        margin-top: 40px;
+        background: #fcfcfc;
+        padding: 30px 20px;
+    }
+
+    .aicc_faq_item {
+        margin-bottom: 20px;
+        border-bottom: 1px solid #eee;
+        padding-bottom: 15px;
+    }
+
+    .aicc_faq_q {
+        font-weight: bold;
+        color: #e31e24;
+        font-size: 17px;
+        display: flex;
+        align-items: flex-start;
+        margin-bottom: 8px;
+    }
+
+    .aicc_faq_q::before {
+        content: 'Q:';
+        margin-right: 10px;
+    }
+
+    .aicc_faq_a {
+        padding-left: 28px;
+        color: #555;
+    }
+
+    .aicc_faq_a::before {
+        content: 'A:';
+        margin-right: 10px;
+        font-weight: bold;
+        color: #333;
+    }
+
+    @media (max-width: 768px) {
+        .aicc_image_gallery {
+            justify-content: center;
+        }
+        .aicc_img_box {
+            width: 100%;
+            max-width: 100% !important;
+        }
+        .aicc_specs_grid {
+            grid-template-columns: 1fr;
+        }
+        .aicc_spec_label {
+            width: 45%;
+            min-width: 120px;
+        }
+    }

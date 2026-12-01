@@ -1,0 +1,84 @@
+
+  .solar-panel-table-wrap {
+    width: 100%;
+    margin: 20px auto;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 12pt;
+    line-height: 1.45;
+    color: #243447;
+    background: #ffffff;
+  }
+
+  .solar-panel-title {
+    margin: 0 0 16px;
+    padding: 18px 20px;
+    border-radius: 10px 10px 0 0;
+    background: linear-gradient(135deg, #0f4c5c, #197278);
+    color: #ffffff;
+    font-size: 12pt;
+    font-weight: 700;
+    text-align: center;
+  }
+
+  .solar-panel-table {
+    width: 100%;
+    border-collapse: collapse;
+    overflow: hidden;
+    border: 1px solid #cbd5dc;
+    box-shadow: 0 4px 14px rgba(15, 76, 92, 0.12);
+    background: #ffffff;
+  }
+
+  .solar-panel-table th {
+    padding: 13px 12px;
+    border: 1px solid #b8c8cf;
+    background: #dceff0;
+    color: #123b45;
+    font-weight: 700;
+    text-align: left;
+    vertical-align: middle;
+  }
+
+  .solar-panel-table td {
+    padding: 12px;
+    border: 1px solid #d5e0e4;
+    vertical-align: top;
+  }
+
+  .solar-panel-table tbody tr:nth-child(even) {
+    background: #f7fbfb;
+  }
+
+  .solar-panel-table tbody tr:hover {
+    background: #eef8f8;
+  }
+
+  .solar-panel-table .category {
+    width: 18%;
+    color: #0f4c5c;
+    font-weight: 700;
+  }
+
+  .solar-panel-table .rigid {
+    width: 27%;
+  }
+
+  .solar-panel-table .flexible {
+    width: 27%;
+  }
+
+  .solar-panel-table .guidance {
+    width: 28%;
+  }
+
+  .solar-panel-note {
+    margin: 14px 0 0;
+    padding: 14px 16px;
+    border-left: 4px solid #f4a261;
+    background: #fff8ed;
+    color: #4a3b2a;
+  }
+
+  .solar-panel-note strong {
+    color: #8a4b08;
+  }

@@ -1,0 +1,188 @@
+
+    .sol_container {
+        font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+        color: #333;
+        line-height: 1.6;
+        width: 100%;
+        margin: 0;
+        padding: 0;
+        background: #fff;
+    }
+
+    .sol_section {
+        padding: 20px 0;
+        border-bottom: 1px solid #eee;
+    }
+
+    .sol_title_box {
+        display: flex;
+        align-items: center;
+        margin-bottom: 20px;
+        border-left: 5px solid #e60012;
+        padding-left: 15px;
+    }
+
+    .sol_title {
+        font-size: 24px;
+        color: #e60012;
+        margin: 0;
+        font-weight: bold;
+        text-transform: uppercase;
+    }
+
+    .sol_grid_info {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+        gap: 15px;
+        margin-bottom: 30px;
+    }
+
+    .sol_info_item {
+        display: flex;
+        background: #f9f9f9;
+        padding: 10px;
+        border-radius: 4px;
+        transition: transform 0.2s;
+    }
+
+    .sol_info_item:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    }
+
+    .sol_label {
+        font-weight: bold;
+        color: #666;
+        width: 140px;
+        flex-shrink: 0;
+        display: flex;
+        align-items: center;
+    }
+
+    .sol_label::before {
+        content: '●';
+        color: #e60012;
+        margin-right: 8px;
+        font-size: 12px;
+    }
+
+    .sol_value {
+        color: #333;
+    }
+
+    .sol_table_wrapper {
+        overflow-x: auto;
+        margin: 20px 0;
+    }
+
+    .sol_table {
+        width: 100%;
+        border-collapse: collapse;
+        border: 1px solid #ddd;
+    }
+
+    .sol_table td {
+        padding: 12px 15px;
+        border: 1px solid #ddd;
+    }
+
+    .sol_table tr:nth-child(even) {
+        background-color: #fcfcfc;
+    }
+
+    .sol_table td:first-child {
+        background-color: #fff1f0;
+        font-weight: bold;
+        width: 30%;
+        color: #e60012;
+    }
+
+    .sol_img_gallery {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 15px;
+        justify-content: center;
+        margin: 20px 0;
+    }
+
+    .sol_img_item {
+        flex: 1;
+        min-width: 280px;
+        max-width: 33%;
+    }
+
+    .sol_img_item_2 {
+        flex: 1;
+        min-width: 280px;
+        max-width: 48%;
+    }
+
+    .sol_single_img {
+        max-width: 600px;
+        width: 100%;
+        margin: 20px auto;
+        display: block;
+    }
+
+    .sol_img_style {
+        width: 100%;
+        height: auto;
+        display: block;
+        border: 1px solid #ddd;
+        box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+        border-radius: 4px;
+        transition: 0.3s;
+    }
+
+    .sol_highlight_text {
+        font-size: 20px;
+        color: #e60012;
+        margin: 25px 0 15px;
+        font-weight: 600;
+        display: flex;
+        align-items: center;
+    }
+
+    .sol_faq_section {
+        margin-top: 40px;
+        background: #fdfdfd;
+        padding: 20px;
+    }
+
+    .sol_faq_item {
+        margin-bottom: 15px;
+        border-bottom: 1px dashed #ccc;
+        padding-bottom: 15px;
+    }
+
+    .sol_faq_q {
+        font-weight: bold;
+        color: #e60012;
+        font-size: 16px;
+        margin-bottom: 5px;
+        display: flex;
+        align-items: flex-start;
+    }
+
+    .sol_faq_q::before {
+        content: 'Q:';
+        margin-right: 10px;
+    }
+
+    .sol_faq_a {
+        color: #555;
+        padding-left: 28px;
+    }
+
+    @media (max-width: 768px) {
+        .sol_img_item, .sol_img_item_2 {
+            max-width: 100%;
+            flex: none;
+        }
+        .sol_grid_info {
+            grid-template-columns: 1fr;
+        }
+        .sol_table td:first-child {
+            width: 40%;
+        }
+    }

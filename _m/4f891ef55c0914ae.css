@@ -1,0 +1,176 @@
+
+    .sr_seo_wrapper {
+        font-family: 'Arial', sans-serif;
+        color: #333;
+        line-height: 1.6;
+        width: 100%;
+        margin: 0;
+        padding: 0;
+    }
+
+    .sr_seo_section {
+        padding: 20px 0;
+        margin-bottom: 20px;
+    }
+
+    .sr_seo_title {
+        color: #e60012;
+        font-size: 24px;
+        font-weight: bold;
+        border-left: 5px solid #e60012;
+        padding-left: 15px;
+        margin-bottom: 20px;
+        text-transform: uppercase;
+        display: flex;
+        align-items: center;
+    }
+
+    .sr_seo_title svg {
+        margin-right: 10px;
+        fill: #e60012;
+    }
+
+    /* Basic Info Grid */
+    .sr_seo_info_grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+        gap: 10px;
+        background: #f9f9f9;
+        padding: 15px;
+    }
+
+    .sr_seo_info_item {
+        display: flex;
+        border-bottom: 1px solid #eee;
+        padding: 8px 0;
+    }
+
+    .sr_seo_label {
+        font-weight: bold;
+        width: 150px;
+        color: #666;
+    }
+
+    .sr_seo_value {
+        flex: 1;
+        color: #333;
+    }
+
+    /* Image Layouts */
+    .sr_seo_img_container {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 15px;
+        justify-content: center;
+        margin: 20px 0;
+    }
+
+    .sr_seo_img_item {
+        flex: 1;
+        min-width: 280px;
+        max-width: 600px;
+    }
+
+    .sr_seo_img_item img {
+        width: 100%;
+        height: auto;
+        display: block;
+        border: 1px solid #ddd;
+        box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        border-radius: 4px;
+        object-fit: contain;
+    }
+
+    /* Features List */
+    .sr_seo_features {
+        list-style: none;
+        padding: 0;
+    }
+
+    .sr_seo_features li {
+        margin-bottom: 12px;
+        padding-left: 30px;
+        position: relative;
+    }
+
+    .sr_seo_features li::before {
+        content: '✓';
+        position: absolute;
+        left: 0;
+        color: #e60012;
+        font-weight: bold;
+        font-size: 20px;
+    }
+
+    /* Table Styling */
+    .sr_seo_table_box {
+        overflow-x: auto;
+        margin: 20px 0;
+    }
+
+    .sr_seo_table {
+        width: 100%;
+        border-collapse: collapse;
+        border: 1px solid #ddd;
+    }
+
+    .sr_seo_table td {
+        padding: 12px;
+        border: 1px solid #ddd;
+        font-size: 15px;
+    }
+
+    .sr_seo_table tr:nth-child(even) {
+        background-color: #fcfcfc;
+    }
+
+    .sr_seo_table b {
+        color: #e60012;
+    }
+
+    /* FAQ Section */
+    .sr_seo_faq_container {
+        margin-top: 40px;
+        border-top: 2px solid #e60012;
+        padding-top: 20px;
+    }
+
+    .sr_seo_faq_item {
+        margin-bottom: 15px;
+        background: #fff5f5;
+        padding: 15px;
+        border-radius: 5px;
+    }
+
+    .sr_seo_faq_q {
+        font-weight: bold;
+        color: #e60012;
+        margin-bottom: 5px;
+        display: flex;
+        align-items: center;
+    }
+
+    .sr_seo_faq_q::before {
+        content: 'Q:';
+        margin-right: 8px;
+    }
+
+    .sr_seo_faq_a::before {
+        content: 'A:';
+        margin-right: 8px;
+        font-weight: bold;
+    }
+
+    /* Mobile Responsive */
+    @media (max-width: 768px) {
+        .sr_seo_img_item {
+            max-width: 100%;
+            flex: 0 0 100%;
+        }
+        .sr_seo_info_grid {
+            grid-template-columns: 1fr;
+        }
+        .sr_seo_label {
+            width: 120px;
+        }
+    }

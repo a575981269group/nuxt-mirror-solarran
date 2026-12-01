@@ -1,0 +1,226 @@
+
+/* CSS Reset & Core Styles */
+.aicc_container {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #333;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+    background-color: #fff;
+}
+
+/* Banner Section */
+.aicc_banner {
+    width: 100%;
+    height: 400px;
+    background: linear-gradient(135deg, #cc0000 0%, #ff4d4d 100%);
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: #fff;
+    overflow: hidden;
+}
+
+.aicc_banner::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 200%;
+    height: 200%;
+    background: radial-gradient(circle, rgba(255,255,255,0.1) 0%, transparent 80%);
+    animation: aicc_pulse 10s infinite linear;
+}
+
+@keyframes aicc_pulse {
+    0% { transform: translate(-25%, -25%); }
+    50% { transform: translate(0%, 0%); }
+    100% { transform: translate(-25%, -25%); }
+}
+
+.aicc_banner h1 {
+    font-size: 3rem;
+    margin-bottom: 15px;
+    z-index: 1;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.aicc_banner p {
+    font-size: 1.4rem;
+    z-index: 1;
+    font-weight: 300;
+    max-width: 800px;
+}
+
+/* Layout Modules */
+.aicc_module_white { background-color: #ffffff; padding: 60px 0; }
+.aicc_module_gray { background-color: #f8f8f8; padding: 60px 0; }
+
+.aicc_wrapper {
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.aicc_section_title {
+    text-align: center;
+    margin-bottom: 50px;
+    color: #cc0000;
+}
+
+.aicc_section_title h2 {
+    font-size: 2.5rem;
+    position: relative;
+    display: inline-block;
+    padding-bottom: 10px;
+}
+
+.aicc_section_title h2::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 80px;
+    height: 4px;
+    background: #cc0000;
+}
+
+/* Grid Layouts */
+.aicc_grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 25px;
+    margin-bottom: 40px;
+}
+
+/* Ensuring no orphans for products - specific for 8 items */
+.aicc_product_grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+@media (max-width: 1024px) {
+    .aicc_product_grid { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 600px) {
+    .aicc_product_grid { grid-template-columns: 1fr; }
+}
+
+/* Card Effects */
+.aicc_card {
+    background: #fff;
+    border: 1px solid #eee;
+    border-radius: 12px;
+    padding: 20px;
+    transition: all 0.3s ease;
+    position: relative;
+    overflow: hidden;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+.aicc_card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(204, 0, 0, 0.1);
+    border-color: #cc0000;
+}
+
+.aicc_card i {
+    font-size: 2.5rem;
+    color: #cc0000;
+    margin-bottom: 15px;
+}
+
+/* Product Card Styling */
+.aicc_prod_item {
+    background: #fff;
+    border: 1px solid #e0e0e0;
+    padding: 15px;
+    text-align: center;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.aicc_prod_item:hover {
+    border-color: #cc0000;
+}
+
+.aicc_prod_item img {
+    max-width: 100%;
+    height: auto;
+    object-fit: contain;
+    margin-bottom: 10px;
+}
+
+.aicc_prod_item a {
+    text-decoration: none;
+    color: #333;
+    font-size: 14px;
+    font-weight: 600;
+    display: block;
+    height: 60px;
+    overflow: hidden;
+}
+
+/* Stat Counter */
+.aicc_stats_bar {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    background: #cc0000;
+    color: #fff;
+    padding: 40px 0;
+    text-align: center;
+}
+
+.aicc_stat_item h3 { font-size: 2.5rem; margin: 0; }
+.aicc_stat_item p { font-size: 1rem; margin: 5px 0 0; opacity: 0.9; }
+
+/* Text Highlights */
+.aicc_highlight {
+    color: #cc0000;
+    font-weight: bold;
+    border-bottom: 2px solid #cc0000;
+}
+
+/* Content Blocks */
+.aicc_content_flex {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    margin-bottom: 40px;
+}
+
+.aicc_content_flex.reverse { flex-direction: row-reverse; }
+
+.aicc_text_box { flex: 1; }
+.aicc_img_box { flex: 1; }
+.aicc_img_box img { width: 100%; border-radius: 15px; box-shadow: 0 10px 20px rgba(0,0,0,0.1); }
+
+@media (max-width: 768px) {
+    .aicc_content_flex, .aicc_content_flex.reverse { flex-direction: column; }
+    .aicc_banner h1 { font-size: 2rem; }
+    .aicc_stats_bar { grid-template-columns: repeat(2, 1fr); gap: 20px; }
+}
+
+/* SEO Tech Icons (Simulated with CSS/Unicode) */
+.aicc_icon_box {
+    width: 60px;
+    height: 60px;
+    background: #cc0000;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 24px;
+    margin-bottom: 20px;
+}

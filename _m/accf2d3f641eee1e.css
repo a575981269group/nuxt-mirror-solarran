@@ -1,0 +1,96 @@
+
+  .snow-solar-table {
+    width: 100%;
+    max-width: 1200px;
+    margin: 20px auto;
+    border-collapse: separate;
+    border-spacing: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 12pt;
+    color: #243447;
+    background: #ffffff;
+    border: 1px solid #d8e3ec;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 6px 18px rgba(42, 74, 104, 0.12);
+  }
+
+  .snow-solar-table caption {
+    caption-side: top;
+    padding: 18px 20px;
+    background: linear-gradient(135deg, #1769aa, #4da3d9);
+    color: #ffffff;
+    font-size: 12pt;
+    font-weight: 700;
+    text-align: left;
+    letter-spacing: 0.2px;
+  }
+
+  .snow-solar-table thead th {
+    background: #eaf4fb;
+    color: #174a70;
+    font-weight: 700;
+    text-align: center;
+    padding: 13px 10px;
+    border-bottom: 2px solid #b9d7e9;
+    vertical-align: middle;
+  }
+
+  .snow-solar-table tbody td {
+    padding: 12px 10px;
+    border-bottom: 1px solid #e2ebf1;
+    text-align: center;
+    vertical-align: middle;
+    line-height: 1.45;
+  }
+
+  .snow-solar-table tbody tr:nth-child(even) {
+    background: #f8fbfd;
+  }
+
+  .snow-solar-table tbody tr:hover {
+    background: #eef7fc;
+  }
+
+  .snow-solar-table tbody tr:last-child td {
+    border-bottom: none;
+  }
+
+  .snow-solar-table td:first-child,
+  .snow-solar-table th:first-child {
+    text-align: left;
+  }
+
+  .condition {
+    font-weight: 700;
+    color: #1b557e;
+  }
+
+  .high-impact {
+    color: #a43f2b;
+    font-weight: 700;
+  }
+
+  .moderate-impact {
+    color: #9a6815;
+    font-weight: 700;
+  }
+
+  .low-impact {
+    color: #28704c;
+    font-weight: 700;
+  }
+
+  .snow-solar-note {
+    width: 100%;
+    max-width: 1200px;
+    margin: 10px auto 0;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 12pt;
+    color: #435466;
+    line-height: 1.55;
+  }
+
+  .snow-solar-note strong {
+    color: #243447;
+  }

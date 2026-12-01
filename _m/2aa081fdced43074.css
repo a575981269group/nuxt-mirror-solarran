@@ -1,0 +1,35 @@
+
+    /* Global Styles */
+    .aicc_wrapper { font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; color: #333; line-height: 1.6; background-color: #f9f9f9; }
+    .aicc_container { max-width: 1280px; margin: 0 auto; padding: 0 20px; box-sizing: border-box; }
+    .aicc_row { display: flex; flex-wrap: wrap; margin: 0 -15px; }
+    .aicc_col { padding: 0 15px; box-sizing: border-box; }
+    
+    /* Banner */
+    .aicc_banner { height: 400px; width: 100%; display: flex; flex-direction: column; justify-content: center; align-items: center; color: white; text-align: center; background: linear-gradient(135deg, #d32f2f, #8b0000); background-size: 200% 200%; animation: aicc_gradient 10s ease infinite; position: relative; }
+    @keyframes aicc_gradient { 0% { background-position: 0% 50%; } 50% { background-position: 100% 50%; } 100% { background-position: 0% 50%; } }
+    .aicc_banner h1 { font-size: 3rem; margin-bottom: 10px; text-transform: uppercase; }
+    .aicc_banner p { font-size: 1.2rem; opacity: 0.9; }
+
+    /* Buttons */
+    .aicc_btn { display: inline-block; padding: 12px 30px; background: #fff; color: #d32f2f; text-decoration: none; font-weight: bold; border-radius: 5px; margin-top: 20px; transition: 0.3s; border: 2px solid #fff; }
+    .aicc_btn:hover { background: transparent; color: #fff; }
+
+    /* Product Cards */
+    .aicc_grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 20px; padding: 40px 0; }
+    .aicc_card { background: #fff; border: 1px solid #eee; border-radius: 10px; padding: 20px; transition: transform 0.3s, box-shadow 0.3s; display: flex; flex-direction: column; align-items: center; text-align: center; border-top: 4px solid #d32f2f; }
+    .aicc_card:hover { transform: translateY(-10px); box-shadow: 0 10px 20px rgba(0,0,0,0.1); }
+    .aicc_card img { max-width: 100%; height: auto; margin-bottom: 15px; }
+    .aicc_card a { text-decoration: none; color: #333; font-weight: 600; font-size: 0.95rem; }
+
+    /* Content Styling */
+    .aicc_section { padding: 60px 0; background: #fff; }
+    .aicc_section.gray { background: #f4f4f4; }
+    .aicc_h2 { color: #d32f2f; text-align: center; margin-bottom: 30px; font-size: 2.2rem; }
+    .aicc_text { max-width: 900px; margin: 0 auto 30px; text-align: justify; }
+    .aicc_icon_box { display: flex; justify-content: center; gap: 40px; margin: 40px 0; flex-wrap: wrap; }
+    .aicc_stat { text-align: center; }
+    .aicc_stat_num { font-size: 2.5rem; font-weight: bold; color: #d32f2f; display: block; }
+
+    /* Responsive adjustments */
+    @media (max-width: 768px) { .aicc_banner h1 { font-size: 2rem; } }

@@ -1,0 +1,192 @@
+
+    .aicc_container {
+        width: 100%;
+        max-width: 1200px;
+        margin: 0 auto;
+        font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+        color: #333;
+        line-height: 1.6;
+    }
+
+    .aicc_section {
+        padding: 20px 0;
+        margin-bottom: 30px;
+    }
+
+    .aicc_title_wrapper {
+        display: flex;
+        align-items: center;
+        margin-bottom: 20px;
+        border-bottom: 2px solid #e60012;
+        padding-bottom: 10px;
+    }
+
+    .aicc_icon {
+        width: 32px;
+        height: 32px;
+        background-color: #e60012;
+        color: #fff;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        border-radius: 50%;
+        margin-right: 15px;
+        font-weight: bold;
+        flex-shrink: 0;
+    }
+
+    .aicc_section_h2 {
+        font-size: 24px;
+        color: #333;
+        margin: 0;
+        text-transform: uppercase;
+        font-weight: 700;
+    }
+
+    .aicc_grid_info {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+        gap: 10px;
+        background: #f9f9f9;
+        padding: 20px;
+    }
+
+    .aicc_info_item {
+        display: flex;
+        border-bottom: 1px solid #eee;
+        padding: 8px 0;
+    }
+
+    .aicc_info_label {
+        font-weight: 600;
+        width: 180px;
+        color: #666;
+    }
+
+    .aicc_info_value {
+        flex: 1;
+        color: #333;
+    }
+
+    .aicc_desc_content {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 20px;
+        align-items: flex-start;
+    }
+
+    .aicc_desc_text {
+        flex: 1;
+        min-width: 300px;
+    }
+
+    .aicc_highlight_text {
+        font-size: 18px;
+        color: #e60012;
+        font-weight: bold;
+        margin-bottom: 10px;
+        display: block;
+    }
+
+    .aicc_img_single {
+        max-width: 600px;
+        width: 100%;
+        height: auto;
+        border: 1px solid #ddd;
+        box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        display: block;
+        margin: 10px 0;
+    }
+
+    .aicc_img_gallery {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+        gap: 15px;
+        margin: 20px 0;
+    }
+
+    .aicc_img_gallery img {
+        width: 100%;
+        height: auto;
+        border: 1px solid #ddd;
+        box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+        transition: transform 0.3s ease;
+    }
+
+    .aicc_table_wrapper {
+        overflow-x: auto;
+    }
+
+    .aicc_spec_table {
+        width: 100%;
+        border-collapse: collapse;
+        margin-top: 15px;
+    }
+
+    .aicc_spec_table th, .aicc_spec_table td {
+        border: 1px solid #ddd;
+        padding: 12px;
+        text-align: left;
+    }
+
+    .aicc_spec_table tr:nth-child(even) {
+        background-color: #fcfcfc;
+    }
+
+    .aicc_spec_table tr:hover {
+        background-color: #fff5f5;
+    }
+
+    .aicc_spec_header {
+        background-color: #e60012;
+        color: #ffffff;
+        text-align: center !important;
+        font-weight: bold;
+    }
+
+    .aicc_faq_list {
+        margin-top: 20px;
+    }
+
+    .aicc_faq_item {
+        margin-bottom: 15px;
+        border: 1px solid #eee;
+        border-left: 4px solid #e60012;
+        padding: 15px;
+        background: #fff;
+    }
+
+    .aicc_faq_q {
+        font-weight: bold;
+        color: #e60012;
+        margin-bottom: 5px;
+        display: flex;
+        align-items: center;
+    }
+
+    .aicc_faq_q::before {
+        content: "Q:";
+        margin-right: 8px;
+        font-size: 18px;
+    }
+
+    .aicc_faq_a {
+        color: #555;
+        padding-left: 25px;
+    }
+
+    @media (max-width: 768px) {
+        .aicc_grid_info {
+            grid-template-columns: 1fr;
+        }
+        .aicc_info_label {
+            width: 140px;
+            font-size: 14px;
+        }
+        .aicc_section_h2 {
+            font-size: 20px;
+        }
+        .aicc_img_gallery {
+            grid-template-columns: 1fr;
+        }
+    }

@@ -1,0 +1,584 @@
+
+  :root {
+    --aicc-primary: #D32F2F;
+    --aicc-primary-dark: #8B0000;
+    --aicc-accent: #FF5252;
+    --aicc-bg-light: #F9F9F9;
+    --aicc-bg-dark: #1E1E1E;
+    --aicc-bg-card: #FFFFFF;
+    --aicc-text-dark: #2C3E50;
+    --aicc-text-light: #F5F5F5;
+    --aicc-border-color: #E0E0E0;
+    --aicc-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
+    --aicc-shadow-hover: 0 16px 40px rgba(211, 47, 47, 0.15);
+  }
+
+  .aicc_wrapper {
+    font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, sans-serif;
+    color: var(--aicc-text-dark);
+    line-height: 1.7;
+    background-color: var(--aicc-bg-light);
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+
+  .aicc_wrapper * {
+    box-sizing: border-box;
+  }
+
+  /* Full Screen Banner with Dynamic Animation */
+  .aicc_banner {
+    position: relative;
+    width: 100%;
+    height: 480px;
+    background: linear-gradient(135deg, #8B0000 0%, #D32F2F 50%, #FF5252 100%);
+    background-size: 200% 200%;
+    animation: aicc_gradientFlow 15s ease infinite;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--aicc-text-light);
+    text-align: center;
+    padding: 0 20px;
+    overflow: hidden;
+  }
+
+  @keyframes aicc_gradientFlow {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+  }
+
+  .aicc_banner::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: radial-gradient(circle, transparent 20%, rgba(0, 0, 0, 0.4) 100%);
+    z-index: 1;
+  }
+
+  .aicc_banner_content {
+    position: relative;
+    z-index: 2;
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+
+  .aicc_banner h1 {
+    font-size: 2.8rem;
+    font-weight: 800;
+    margin-bottom: 15px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    text-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+  }
+
+  .aicc_banner p {
+    font-size: 1.25rem;
+    max-width: 800px;
+    margin: 0 auto 30px auto;
+    font-weight: 300;
+    color: rgba(255, 255, 255, 0.9);
+  }
+
+  /* Container Width & Layout */
+  .aicc_container {
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 60px 20px;
+  }
+
+  /* Section Styling */
+  .aicc_section {
+    padding: 80px 0;
+    width: 100%;
+  }
+
+  .aicc_bg_white {
+    background-color: #FFFFFF;
+  }
+
+  .aicc_bg_grey {
+    background-color: #F4F6F9;
+  }
+
+  /* Typography */
+  .aicc_section_title {
+    font-size: 2.2rem;
+    font-weight: 700;
+    color: var(--aicc-text-dark);
+    margin-bottom: 20px;
+    text-align: center;
+    position: relative;
+    padding-bottom: 15px;
+  }
+
+  .aicc_section_title::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 80px;
+    height: 4px;
+    background-color: var(--aicc-primary);
+    border-radius: 2px;
+  }
+
+  .aicc_subtitle {
+    text-align: center;
+    max-width: 800px;
+    margin: 0 auto 50px auto;
+    font-size: 1.1rem;
+    color: #666;
+  }
+
+  /* Product Grid Framework */
+  .aicc_product_grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 24px;
+    margin-bottom: 40px;
+  }
+
+  .aicc_product_grid_8 {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 24px;
+  }
+
+  .aicc_product_card {
+    background: var(--aicc-bg-card);
+    border: 1px solid var(--aicc-border-color);
+    border-radius: 8px;
+    overflow: hidden;
+    transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.02);
+  }
+
+  .aicc_product_card:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--aicc-shadow-hover);
+    border-color: var(--aicc-primary);
+  }
+
+  .aicc_product_img_box {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    overflow: hidden;
+    background-color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 15px;
+    border-bottom: 1px solid #f0f0f0;
+  }
+
+  .aicc_product_img_box img {
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain;
+    transition: transform 0.5s ease;
+  }
+
+  .aicc_product_card:hover .aicc_product_img_box img {
+    transform: scale(1.05);
+  }
+
+  .aicc_product_info {
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+    justify-content: space-between;
+  }
+
+  .aicc_product_title {
+    font-size: 1rem;
+    font-weight: 600;
+    line-height: 1.4;
+    margin-bottom: 15px;
+    height: 2.8em;
+    overflow: hidden;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+  }
+
+  .aicc_product_title a {
+    color: var(--aicc-text-dark);
+    text-decoration: none;
+    transition: color 0.2s;
+  }
+
+  .aicc_product_title a:hover {
+    color: var(--aicc-primary);
+  }
+
+  .aicc_product_btn {
+    display: inline-block;
+    padding: 10px 15px;
+    background-color: #F5F5F5;
+    color: var(--aicc-text-dark);
+    text-align: center;
+    border-radius: 4px;
+    font-weight: 600;
+    font-size: 0.9rem;
+    text-decoration: none;
+    transition: all 0.2s;
+  }
+
+  .aicc_product_card:hover .aicc_product_btn {
+    background-color: var(--aicc-primary);
+    color: #fff;
+  }
+
+  /* Whitepaper Structured Layouts */
+  .aicc_editorial_grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 50px;
+    align-items: center;
+    margin-bottom: 60px;
+  }
+
+  .aicc_editorial_content h3 {
+    font-size: 1.8rem;
+    color: var(--aicc-text-dark);
+    margin-bottom: 20px;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .aicc_editorial_content p {
+    margin-bottom: 20px;
+    color: #555;
+    font-size: 1.05rem;
+  }
+
+  .aicc_editorial_img {
+    position: relative;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: var(--aicc-shadow);
+  }
+
+  .aicc_editorial_img img {
+    width: 100%;
+    height: auto;
+    display: block;
+  }
+
+  /* Stats Section & Visualization Counters */
+  .aicc_stats_grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 30px;
+    margin: 40px 0;
+  }
+
+  .aicc_stat_card {
+    background: #fff;
+    padding: 30px 20px;
+    border-radius: 8px;
+    text-align: center;
+    box-shadow: var(--aicc-shadow);
+    border-top: 4px solid var(--aicc-primary);
+    transition: transform 0.3s;
+  }
+
+  .aicc_stat_card:hover {
+    transform: translateY(-5px);
+  }
+
+  .aicc_stat_number {
+    font-size: 2.5rem;
+    font-weight: 800;
+    color: var(--aicc-primary);
+    margin-bottom: 10px;
+  }
+
+  .aicc_stat_label {
+    font-size: 0.95rem;
+    color: #666;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+  }
+
+  /* Value Prop Cards (Industry 4.0 / Local WA challenges) */
+  .aicc_prop_grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    margin-top: 40px;
+  }
+
+  .aicc_prop_card {
+    background: #fff;
+    padding: 40px 30px;
+    border-radius: 8px;
+    box-shadow: var(--aicc-shadow);
+    border: 1px solid #ECEFF1;
+    transition: all 0.3s;
+    position: relative;
+  }
+
+  .aicc_prop_card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 4px;
+    height: 100%;
+    background-color: var(--aicc-primary);
+    opacity: 0;
+    transition: opacity 0.3s;
+  }
+
+  .aicc_prop_card:hover {
+    transform: translateY(-3px);
+    box-shadow: var(--aicc-shadow-hover);
+  }
+
+  .aicc_prop_card:hover::before {
+    opacity: 1;
+  }
+
+  .aicc_prop_icon {
+    width: 50px;
+    height: 50px;
+    background-color: rgba(211, 47, 47, 0.1);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 25px;
+  }
+
+  .aicc_prop_icon svg {
+    width: 24px;
+    height: 24px;
+    fill: var(--aicc-primary);
+  }
+
+  .aicc_prop_card h4 {
+    font-size: 1.3rem;
+    font-weight: 700;
+    margin-bottom: 15px;
+    color: var(--aicc-text-dark);
+  }
+
+  /* Inquiry CTA Module */
+  .aicc_cta_module {
+    background: linear-gradient(135deg, #1E1E1E 0%, #2D2D2D 100%);
+    border-radius: 12px;
+    padding: 60px 40px;
+    text-align: center;
+    color: #fff;
+    margin: 60px 0;
+    position: relative;
+    overflow: hidden;
+    box-shadow: var(--aicc-shadow);
+  }
+
+  .aicc_cta_module::after {
+    content: '';
+    position: absolute;
+    top: -50%;
+    right: -20%;
+    width: 400px;
+    height: 400px;
+    background: radial-gradient(circle, rgba(211, 47, 47, 0.15) 0%, transparent 70%);
+    pointer-events: none;
+  }
+
+  .aicc_cta_module h3 {
+    font-size: 2.2rem;
+    font-weight: 800;
+    margin-bottom: 20px;
+  }
+
+  .aicc_cta_module p {
+    font-size: 1.1rem;
+    max-width: 800px;
+    margin: 0 auto 30px auto;
+    color: #ccc;
+  }
+
+  .aicc_btn_primary {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    background: linear-gradient(90deg, var(--aicc-primary) 0%, var(--aicc-accent) 100%);
+    color: #fff;
+    padding: 16px 36px;
+    border-radius: 30px;
+    font-weight: 700;
+    text-decoration: none;
+    font-size: 1.1rem;
+    box-shadow: 0 4px 15px rgba(211, 47, 47, 0.4);
+    transition: all 0.3s;
+  }
+
+  .aicc_btn_primary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 25px rgba(211, 47, 47, 0.6);
+  }
+
+  /* FAQ Accordion Design */
+  .aicc_faq_container {
+    max-width: 1000px;
+    margin: 40px auto 0 auto;
+  }
+
+  .aicc_faq_item {
+    background: #fff;
+    border: 1px solid var(--aicc-border-color);
+    margin-bottom: 15px;
+    border-radius: 6px;
+    overflow: hidden;
+    transition: all 0.3s;
+  }
+
+  .aicc_faq_item:hover {
+    border-color: var(--aicc-primary);
+  }
+
+  .aicc_faq_question {
+    padding: 22px 30px;
+    font-weight: 600;
+    font-size: 1.1rem;
+    cursor: pointer;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #fff;
+    transition: background-color 0.2s;
+  }
+
+  .aicc_faq_question:hover {
+    background-color: #FAFAFA;
+  }
+
+  .aicc_faq_answer {
+    padding: 0 30px;
+    max-height: 0;
+    overflow: hidden;
+    transition: all 0.3s cubic-bezier(0, 1, 0, 1);
+    color: #555;
+    font-size: 1rem;
+    line-height: 1.8;
+  }
+
+  /* Trigger open state visually or via simple CSS/HTML structure */
+  .aicc_faq_item.active .aicc_faq_answer {
+    padding: 0 30px 25px 30px;
+    max-height: 1000px;
+    transition: all 0.3s cubic-bezier(1, 0, 1, 0);
+  }
+
+  .aicc_faq_icon {
+    font-size: 1.4rem;
+    color: var(--aicc-primary);
+    transition: transform 0.3s;
+  }
+
+  /* Details tag styling fallback to keep purely HTML based interactive accordions without heavy JS */
+  details.aicc_faq_details {
+    background: #fff;
+    border: 1px solid var(--aicc-border-color);
+    margin-bottom: 15px;
+    border-radius: 6px;
+    overflow: hidden;
+  }
+
+  details.aicc_faq_details[open] {
+    border-color: var(--aicc-primary);
+    box-shadow: var(--aicc-shadow);
+  }
+
+  details.aicc_faq_details summary {
+    padding: 22px 30px;
+    font-weight: 700;
+    font-size: 1.1rem;
+    cursor: pointer;
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    outline: none;
+    color: var(--aicc-text-dark);
+  }
+
+  details.aicc_faq_details summary::-webkit-details-marker {
+    display: none;
+  }
+
+  details.aicc_faq_details summary::after {
+    content: '+';
+    font-size: 1.5rem;
+    color: var(--aicc-primary);
+    font-weight: bold;
+    transition: transform 0.3s;
+  }
+
+  details.aicc_faq_details[open] summary::after {
+    content: '−';
+    transform: rotate(180deg);
+  }
+
+  .aicc_faq_desc {
+    padding: 0 30px 25px 30px;
+    color: #555;
+    font-size: 1rem;
+    line-height: 1.8;
+    border-top: 1px solid #F0F0F0;
+  }
+
+  /* Responsive Grid Adjustments */
+  @media (max-width: 1200px) {
+    .aicc_product_grid, .aicc_product_grid_8 {
+      grid-template-columns: repeat(3, 1fr);
+    }
+  }
+
+  @media (max-width: 900px) {
+    .aicc_product_grid, .aicc_product_grid_8 {
+      grid-template-columns: repeat(2, 1fr);
+    }
+    .aicc_editorial_grid {
+      grid-template-columns: 1fr;
+      gap: 30px;
+    }
+    .aicc_stats_grid {
+      grid-template-columns: repeat(2, 1fr);
+    }
+    .aicc_prop_grid {
+      grid-template-columns: 1fr;
+    }
+    .aicc_banner h1 {
+      font-size: 2rem;
+    }
+  }
+
+  @media (max-width: 600px) {
+    .aicc_product_grid, .aicc_product_grid_8 {
+      grid-template-columns: 1fr;
+    }
+    .aicc_stats_grid {
+      grid-template-columns: 1fr;
+    }
+    .aicc_banner {
+      height: 400px;
+    }
+  }

@@ -1,0 +1,142 @@
+
+
+
+        h1 {
+            text-align: center;
+            color: white;
+            margin-bottom: 30px;
+            font-size: 2.5em;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+
+        .continent {
+            background: white;
+            border-radius: 15px;
+            margin-bottom: 25px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+        }
+
+        .continent-header {
+            padding: 20px 30px;
+            color: white;
+            font-size: 1.5em;
+            font-weight: bold;
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .continent-header .icon {
+            font-size: 1.5em;
+        }
+
+        /* 各大洲不同颜色 */
+        .asia .continent-header {
+            background: linear-gradient(90deg, #ff6b6b, #ee5a5a);
+        }
+
+        .europe .continent-header {
+            background: linear-gradient(90deg, #4ecdc4, #44a08d);
+        }
+
+        .north-america .continent-header {
+            background: linear-gradient(90deg, #667eea, #764ba2);
+        }
+
+        .south-america .continent-header {
+            background: linear-gradient(90deg, #f093fb, #f5576c);
+        }
+
+        .africa .continent-header {
+            background: linear-gradient(90deg, #ff9a56, #ff6b35);
+        }
+
+        .oceania .continent-header {
+            background: linear-gradient(90deg, #17a2b8, #138496);
+        }
+
+        .southeast-asia .continent-header {
+            background: linear-gradient(90deg, #11998e, #38ef7d);
+        }
+
+        .central-asia .continent-header {
+            background: linear-gradient(90deg, #d4a373, #b5835a);
+        }
+
+        .middle-east .continent-header {
+            background: linear-gradient(90deg, #f7971e, #ffd200);
+        }
+
+        .australia .continent-header {
+            background: linear-gradient(90deg, #1c92d2, #f2fcfe);
+        }
+
+        .russia .continent-header {
+            background: linear-gradient(90deg, #2b5876, #4e4376);
+        }
+
+        .india .continent-header {
+            background: linear-gradient(90deg, #ff7e5f, #feb47b);
+        }
+
+        .countries {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(360px, 1fr));
+            gap: 15px;
+            padding: 25px;
+        }
+
+        .country {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            padding: 12px 15px;
+            background: #f8f9fa;
+            border-radius: 10px;
+            transition: all 0.3s ease;
+            cursor: pointer;
+        }
+
+        .country:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+            background: #fff;
+        }
+
+        .flag {
+            font-size: 2em;
+            line-height: 1;
+        }
+
+        .country-name {
+            font-size: 0.95em;
+            color: #333;
+            font-weight: 500;
+        }
+
+        /* 响应式设计 */
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 1.8em;
+            }
+            
+            .countries {
+                grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+                gap: 10px;
+                padding: 15px;
+            }
+            
+            .country {
+                padding: 10px;
+            }
+            
+            .flag {
+                font-size: 1.5em;
+            }
+            
+            .country-name {
+                font-size: 0.85em;
+            }
+        }
+    

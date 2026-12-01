@@ -1,0 +1,273 @@
+
+/* Base Styles & CSS Variables */
+:root {
+    --aicc-primary: #e31e24;
+    --aicc-primary-dark: #b31419;
+    --aicc-bg-light: #ffffff;
+    --aicc-bg-gray: #f8f9fa;
+    --aicc-text-dark: #222222;
+    --aicc-text-light: #555555;
+    --aicc-transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+}
+
+.aicc_main_wrapper {
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    color: var(--aicc-text-dark);
+    line-height: 1.6;
+    overflow-x: hidden;
+}
+
+.aicc_container {
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* Typography */
+.aicc_main_wrapper h1, .aicc_main_wrapper h2, .aicc_main_wrapper h3 {
+    margin-top: 0;
+    font-weight: 700;
+}
+
+.aicc_main_wrapper h2 {
+    font-size: 2.5rem;
+    margin-bottom: 30px;
+    text-align: center;
+    position: relative;
+    padding-bottom: 15px;
+}
+
+.aicc_main_wrapper h2::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 80px;
+    height: 4px;
+    background: var(--aicc-primary);
+    border-radius: 2px;
+}
+
+/* Banner Section */
+.aicc_banner {
+    width: 100%;
+    height: 400px;
+    background: linear-gradient(-45deg, #e31e24, #8b0000, #ff4d4d, #b31419);
+    background-size: 400% 400%;
+    animation: aicc_gradientBG 15s ease infinite;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: #fff;
+}
+
+@keyframes aicc_gradientBG {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+.aicc_banner_content h1 {
+    font-size: 3.5rem;
+    margin-bottom: 10px;
+    text-shadow: 2px 2px 10px rgba(0,0,0,0.3);
+}
+
+.aicc_banner_content p {
+    font-size: 1.4rem;
+    opacity: 0.9;
+}
+
+/* Grid Layouts */
+.aicc_product_grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 25px;
+    padding: 40px 0;
+}
+
+/* Ensure no orphan items - make them stretch */
+.aicc_product_grid > *:last-child:nth-child(odd):first-child {
+    grid-column: 1 / -1;
+}
+
+.aicc_product_card {
+    background: #fff;
+    border: 1px solid #eee;
+    border-radius: 12px;
+    overflow: hidden;
+    transition: var(--aicc-transition);
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    position: relative;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+}
+
+.aicc_product_card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(227, 30, 36, 0.15);
+    border-color: var(--aicc-primary);
+}
+
+.aicc_product_card img {
+    width: 100%;
+    height: 250px;
+    object-fit: contain;
+    padding: 20px;
+    background: #fff;
+}
+
+.aicc_product_info {
+    padding: 20px;
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    text-align: center;
+}
+
+.aicc_product_info a {
+    text-decoration: none;
+    color: var(--aicc-text-dark);
+    font-weight: 600;
+    font-size: 1.1rem;
+    transition: color 0.3s;
+}
+
+.aicc_product_info a:hover {
+    color: var(--aicc-primary);
+}
+
+/* Content Modules */
+.aicc_section_white {
+    background-color: var(--aicc-bg-light);
+    padding: 80px 0;
+}
+
+.aicc_section_gray {
+    background-color: var(--aicc-bg-gray);
+    padding: 80px 0;
+}
+
+.aicc_flex_row {
+    display: flex;
+    align-items: center;
+    gap: 50px;
+    margin-bottom: 40px;
+}
+
+.aicc_flex_row.reverse {
+    flex-direction: row-reverse;
+}
+
+.aicc_content_text {
+    flex: 1;
+}
+
+.aicc_content_image {
+    flex: 1;
+}
+
+.aicc_content_image img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 15px;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+}
+
+/* Feature Cards */
+.aicc_feature_grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+    margin-top: 50px;
+}
+
+.aicc_feature_item {
+    padding: 40px;
+    background: #fff;
+    border-bottom: 4px solid #eee;
+    transition: var(--aicc-transition);
+    text-align: center;
+}
+
+.aicc_feature_item:hover {
+    border-bottom-color: var(--aicc-primary);
+    background: #fff;
+    transform: scale(1.02);
+}
+
+.aicc_ico {
+    font-size: 3rem;
+    margin-bottom: 20px;
+    display: inline-block;
+    color: var(--aicc-primary);
+}
+
+/* Stat Counters */
+.aicc_stats_section {
+    background: linear-gradient(135deg, #222 0%, #000 100%);
+    color: #fff;
+    padding: 60px 0;
+    display: flex;
+    justify-content: space-around;
+    text-align: center;
+}
+
+.aicc_stat_box h3 {
+    font-size: 3rem;
+    color: var(--aicc-primary);
+    margin-bottom: 5px;
+}
+
+/* Buttons */
+.aicc_btn_container {
+    text-align: center;
+    margin: 50px 0;
+}
+
+.aicc_inquiry_btn {
+    display: inline-block;
+    padding: 18px 45px;
+    background: var(--aicc-primary);
+    color: #fff;
+    text-decoration: none;
+    font-weight: 700;
+    border-radius: 50px;
+    font-size: 1.2rem;
+    transition: var(--aicc-transition);
+    box-shadow: 0 10px 20px rgba(227, 30, 36, 0.3);
+    border: 2px solid transparent;
+}
+
+.aicc_inquiry_btn:hover {
+    background: transparent;
+    border-color: var(--aicc-primary);
+    color: var(--aicc-primary);
+    transform: translateY(-3px);
+}
+
+/* Highlighted Phrase */
+.aicc_highlight {
+    background: linear-gradient(120deg, rgba(227, 30, 36, 0.1) 0%, rgba(227, 30, 36, 0.1) 100%);
+    padding: 2px 5px;
+    font-weight: 600;
+    color: var(--aicc-primary);
+}
+
+/* Mobile Responsive */
+@media (max-width: 992px) {
+    .aicc_flex_row, .aicc_flex_row.reverse {
+        flex-direction: column;
+    }
+    .aicc_banner_content h1 {
+        font-size: 2.2rem;
+    }
+    .aicc_stats_section {
+        flex-wrap: wrap;
+        gap: 30px;
+    }
+}

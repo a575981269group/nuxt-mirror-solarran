@@ -1,0 +1,192 @@
+
+    .sr_solar_container {
+        font-family: Arial, sans-serif;
+        color: #333;
+        line-height: 1.6;
+        width: 100%;
+        margin: 0;
+        padding: 0;
+        background: #fff;
+    }
+
+    .sr_solar_red {
+        color: #e60012;
+    }
+
+    .sr_solar_section {
+        padding: 20px 0;
+        border-bottom: 1px solid #eee;
+    }
+
+    .sr_solar_title {
+        font-size: 24px;
+        font-weight: bold;
+        color: #e60012;
+        padding-left: 15px;
+        border-left: 5px solid #e60012;
+        margin-bottom: 20px;
+        text-transform: uppercase;
+    }
+
+    .sr_solar_grid {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+        margin-bottom: 20px;
+    }
+
+    .sr_solar_info_item {
+        flex: 1 1 calc(33.333% - 20px);
+        min-width: 250px;
+        padding: 10px;
+        background: #f9f9f9;
+        border-bottom: 2px solid #ddd;
+    }
+
+    .sr_solar_info_label {
+        font-weight: bold;
+        color: #666;
+        font-size: 14px;
+    }
+
+    .sr_solar_info_value {
+        color: #000;
+        font-size: 16px;
+        display: block;
+    }
+
+    .sr_solar_img_box {
+        text-align: center;
+        margin: 20px 0;
+    }
+
+    .sr_solar_img_box img {
+        max-width: 100%;
+        width: auto;
+        height: auto;
+        border: 1px solid #ddd;
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        border-radius: 4px;
+    }
+
+    .sr_solar_img_single {
+        max-width: 600px !important;
+        display: block;
+        margin: 0 auto;
+    }
+
+    .sr_solar_gallery {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .sr_solar_gallery_item {
+        flex: 1;
+        min-width: 280px;
+        max-width: 600px;
+    }
+
+    .sr_solar_list {
+        list-style: none;
+        padding: 0;
+    }
+
+    .sr_solar_list li {
+        padding: 10px 0;
+        padding-left: 35px;
+        position: relative;
+        font-size: 16px;
+    }
+
+    .sr_solar_list li::before {
+        content: '\2714';
+        position: absolute;
+        left: 0;
+        color: #fff;
+        background: #e60012;
+        width: 22px;
+        height: 22px;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 12px;
+    }
+
+    .sr_solar_table_wrapper {
+        overflow-x: auto;
+        margin: 20px 0;
+    }
+
+    .sr_solar_table {
+        width: 100%;
+        border-collapse: collapse;
+        min-width: 600px;
+    }
+
+    .sr_solar_table th,
+    .sr_solar_table td {
+        border: 1px solid #ddd;
+        padding: 12px;
+        text-align: left;
+    }
+
+    .sr_solar_table th {
+        background-color: #f2f2f2;
+        color: #e60012;
+        font-weight: bold;
+    }
+
+    .sr_solar_table tr:nth-child(even) {
+        background-color: #fafafa;
+    }
+
+    .sr_solar_faq {
+        margin-top: 40px;
+        background: #fdfdfd;
+        padding: 20px;
+    }
+
+    .sr_solar_faq_item {
+        margin-bottom: 15px;
+        border-bottom: 1px solid #eee;
+        padding-bottom: 10px;
+    }
+
+    .sr_solar_faq_q {
+        font-weight: bold;
+        color: #e60012;
+        cursor: pointer;
+        display: flex;
+        align-items: center;
+    }
+
+    .sr_solar_faq_q::before {
+        content: '?';
+        background: #e60012;
+        color: #fff;
+        width: 20px;
+        height: 20px;
+        border-radius: 50%;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        margin-right: 10px;
+        font-size: 12px;
+    }
+
+    .sr_solar_faq_a {
+        padding: 10px 0 0 30px;
+        color: #555;
+    }
+
+    @media (max-width: 768px) {
+        .sr_solar_info_item {
+            flex: 1 1 100%;
+        }
+        .sr_solar_gallery_item {
+            max-width: 100%;
+        }
+    }

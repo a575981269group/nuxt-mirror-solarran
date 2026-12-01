@@ -1,0 +1,90 @@
+
+  .solar-table-wrap,
+  .solar-table-wrap * {
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 12pt;
+  }
+
+  .solar-table-wrap {
+    max-width: 1200px;
+    margin: 20px auto;
+    color: #243447;
+  }
+
+  .solar-table-title {
+    margin: 0;
+    padding: 16px 18px;
+    color: #ffffff;
+    background: #174d3a;
+    border-radius: 10px 10px 0 0;
+    font-weight: 700;
+    line-height: 1.4;
+  }
+
+  .solar-table-note {
+    margin: 0;
+    padding: 12px 18px;
+    background: #edf5f0;
+    border-left: 4px solid #68a77f;
+    line-height: 1.5;
+  }
+
+  .solar-table-scroll {
+    overflow-x: auto;
+    border: 1px solid #d7e2dc;
+    border-radius: 0 0 10px 10px;
+  }
+
+  .solar-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #ffffff;
+    line-height: 1.45;
+  }
+
+  .solar-table th {
+    padding: 12px;
+    text-align: left;
+    vertical-align: top;
+    color: #ffffff;
+    background: #28664c;
+    font-weight: 700;
+  }
+
+  .solar-table td {
+    padding: 12px;
+    vertical-align: top;
+    border-bottom: 1px solid #e1e9e4;
+  }
+
+  .solar-table tbody tr:nth-child(even) {
+    background: #f6f9f7;
+  }
+
+  .solar-table tbody tr:last-child td {
+    border-bottom: 0;
+  }
+
+  .solar-table .tip-number {
+    color: #28664c;
+    font-weight: 700;
+    white-space: nowrap;
+  }
+
+  .solar-table .emphasis {
+    font-weight: 700;
+    color: #174d3a;
+  }
+
+  .solar-table-footnote {
+    margin: 10px 2px 0;
+    color: #53635b;
+    line-height: 1.5;
+  }
+
+  @media (max-width: 700px) {
+    .solar-table {
+      min-width: 900px;
+    }
+  }

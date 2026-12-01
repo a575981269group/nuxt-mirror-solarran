@@ -1,0 +1,175 @@
+
+    .aicc_container {
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        line-height: 1.6;
+        color: #333;
+        width: 100%;
+        margin: 0;
+        padding: 0;
+        background: #fff;
+    }
+    .aicc_section {
+        padding: 20px 0;
+        border-bottom: 1px solid #eee;
+    }
+    .aicc_title_box {
+        display: flex;
+        align-items: center;
+        margin-bottom: 20px;
+        border-left: 5px solid #ff0000;
+        padding-left: 15px;
+        background: #fff5f5;
+    }
+    .aicc_title_box i {
+        font-size: 24px;
+        margin-right: 10px;
+        color: #ff0000;
+    }
+    .aicc_h2 {
+        color: #333;
+        font-size: 24px;
+        margin: 0;
+        text-transform: uppercase;
+        font-weight: 700;
+    }
+    .aicc_h3 {
+        color: #ff0000;
+        font-size: 20px;
+        margin: 15px 0;
+        display: flex;
+        align-items: center;
+    }
+    .aicc_h3::before {
+        content: "●";
+        margin-right: 10px;
+        font-size: 14px;
+    }
+    .aicc_grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+        gap: 15px;
+        margin: 15px 0;
+    }
+    .aicc_info_item {
+        display: flex;
+        border-bottom: 1px solid #f0f0f0;
+        padding: 8px 0;
+    }
+    .aicc_info_label {
+        font-weight: bold;
+        width: 180px;
+        color: #666;
+    }
+    .aicc_info_value {
+        flex: 1;
+        color: #333;
+    }
+    .aicc_img_container {
+        text-align: center;
+        margin: 20px 0;
+    }
+    .aicc_img_row {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: flex-start;
+        gap: 15px;
+        margin: 15px 0;
+    }
+    .aicc_img_row img {
+        flex: 1;
+        min-width: 250px;
+        max-width: 32%;
+        height: auto;
+        border: 1px solid #ddd;
+        box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        object-fit: contain;
+    }
+    .aicc_single_img {
+        max-width: 600px;
+        width: 100%;
+        height: auto;
+        border: 1px solid #ddd;
+        box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        display: block;
+        margin: 10px 0;
+    }
+    .aicc_feature_list {
+        list-style: none;
+        padding: 0;
+    }
+    .aicc_feature_list li {
+        padding: 10px;
+        margin-bottom: 5px;
+        background: #fafafa;
+        border-radius: 4px;
+        display: flex;
+        align-items: flex-start;
+    }
+    .aicc_feature_list li::before {
+        content: "✔";
+        color: #ff0000;
+        font-weight: bold;
+        margin-right: 10px;
+    }
+    .aicc_table_wrapper {
+        overflow-x: auto;
+        margin: 20px 0;
+    }
+    .aicc_table {
+        width: 100%;
+        border-collapse: collapse;
+        min-width: 800px;
+    }
+    .aicc_table th, .aicc_table td {
+        border: 1px solid #ddd;
+        padding: 12px;
+        text-align: center;
+        font-size: 14px;
+    }
+    .aicc_table tr:nth-child(even) {
+        background-color: #fcfcfc;
+    }
+    .aicc_table th, .aicc_table .aicc_highlight {
+        background-color: #ff0000;
+        color: #fff;
+        font-weight: bold;
+    }
+    .aicc_faq_box {
+        margin-top: 30px;
+    }
+    .aicc_faq_item {
+        margin-bottom: 20px;
+        border: 1px solid #eee;
+        padding: 15px;
+        border-radius: 5px;
+    }
+    .aicc_faq_q {
+        font-weight: bold;
+        color: #ff0000;
+        font-size: 16px;
+        margin-bottom: 10px;
+        display: block;
+    }
+    .aicc_faq_a {
+        color: #555;
+        font-size: 14px;
+    }
+    .aicc_tag {
+        display: inline-block;
+        background: #ff0000;
+        color: #fff;
+        padding: 2px 10px;
+        border-radius: 3px;
+        font-size: 12px;
+        margin-bottom: 10px;
+    }
+
+    @media (max-width: 768px) {
+        .aicc_img_row img {
+            max-width: 100%;
+            flex: 1 1 100%;
+        }
+        .aicc_info_label {
+            width: 120px;
+        }
+    }

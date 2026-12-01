@@ -1,0 +1,248 @@
+
+    :root {
+        --aicc-main-red: #e60012;
+        --aicc-dark-red: #b3000e;
+        --aicc-light-gray: #f8f9fa;
+        --aicc-text-dark: #222222;
+        --aicc-text-light: #666666;
+        --aicc-white: #ffffff;
+        --aicc-transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+    }
+
+    .aicc_wrapper {
+        font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+        line-height: 1.6;
+        color: var(--aicc-text-dark);
+        margin: 0;
+        padding: 0;
+        overflow-x: hidden;
+    }
+
+    .aicc_full_width {
+        width: 100%;
+    }
+
+    .aicc_container {
+        max-width: 1280px;
+        margin: 0 auto;
+        padding: 60px 20px;
+    }
+
+    /* Banner Section */
+    .aicc_banner {
+        height: 400px;
+        background: linear-gradient(135deg, var(--aicc-main-red) 0%, #800000 100%);
+        position: relative;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+        color: var(--aicc-white);
+        overflow: hidden;
+    }
+
+    .aicc_banner::before {
+        content: '';
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        background: radial-gradient(circle, rgba(255,255,255,0.1) 0%, transparent 70%);
+        animation: aicc_pulse 8s infinite alternate;
+    }
+
+    @keyframes aicc_pulse {
+        0% { transform: scale(1); opacity: 0.3; }
+        100% { transform: scale(1.2); opacity: 0.6; }
+    }
+
+    .aicc_banner_content {
+        position: relative;
+        z-index: 2;
+        max-width: 1000px;
+    }
+
+    .aicc_banner h1 {
+        font-size: 3.5rem;
+        margin-bottom: 20px;
+        font-weight: 800;
+        text-transform: uppercase;
+        letter-spacing: -1px;
+    }
+
+    .aicc_banner p {
+        font-size: 1.4rem;
+        font-weight: 300;
+        opacity: 0.9;
+    }
+
+    /* Grid Layouts */
+    .aicc_product_grid {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 25px;
+        margin: 40px 0;
+    }
+
+    .aicc_product_grid_8 {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 25px;
+        margin: 40px 0;
+    }
+
+    .aicc_card {
+        background: var(--aicc-white);
+        border: 1px solid #eee;
+        border-radius: 12px;
+        padding: 20px;
+        text-align: center;
+        transition: var(--aicc-transition);
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+    }
+
+    .aicc_card:hover {
+        transform: translateY(-10px);
+        box-shadow: 0 15px 30px rgba(230, 0, 18, 0.15);
+        border-color: var(--aicc-main-red);
+    }
+
+    .aicc_card img {
+        max-width: 100%;
+        height: auto;
+        border-radius: 8px;
+        margin-bottom: 15px;
+    }
+
+    .aicc_card a {
+        text-decoration: none;
+        color: var(--aicc-text-dark);
+        font-weight: 600;
+        font-size: 0.95rem;
+        display: block;
+        margin-top: 10px;
+    }
+
+    /* Content Modules */
+    .aicc_module_white { background-color: var(--aicc-white); }
+    .aicc_module_gray { background-color: var(--aicc-light-gray); }
+
+    .aicc_section_title {
+        text-align: center;
+        margin-bottom: 50px;
+    }
+
+    .aicc_section_title h2 {
+        font-size: 2.5rem;
+        color: var(--aicc-main-red);
+        position: relative;
+        display: inline-block;
+        padding-bottom: 15px;
+    }
+
+    .aicc_section_title h2::after {
+        content: '';
+        position: absolute;
+        bottom: 0;
+        left: 50%;
+        transform: translateX(-50%);
+        width: 80px;
+        height: 4px;
+        background: var(--aicc-main-red);
+    }
+
+    .aicc_info_grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 30px;
+    }
+
+    .aicc_info_item {
+        padding: 30px;
+        background: var(--aicc-white);
+        border-left: 5px solid var(--aicc-main-red);
+        border-radius: 0 10px 10px 0;
+        box-shadow: 2px 2px 15px rgba(0,0,0,0.03);
+    }
+
+    .aicc_ico {
+        font-size: 40px;
+        color: var(--aicc-main-red);
+        margin-bottom: 20px;
+        display: block;
+    }
+
+    /* Buttons */
+    .aicc_btn_wrap {
+        text-align: center;
+        margin: 40px 0;
+    }
+
+    .aicc_btn {
+        display: inline-block;
+        padding: 18px 45px;
+        background: var(--aicc-main-red);
+        color: var(--aicc-white);
+        text-decoration: none;
+        border-radius: 50px;
+        font-weight: 700;
+        text-transform: uppercase;
+        letter-spacing: 1px;
+        transition: var(--aicc-transition);
+        box-shadow: 0 4px 15px rgba(230, 0, 18, 0.3);
+    }
+
+    .aicc_btn:hover {
+        background: var(--aicc-dark-red);
+        transform: scale(1.05);
+    }
+
+    /* Stats Counter */
+    .aicc_stats_section {
+        display: flex;
+        justify-content: space-around;
+        background: #222;
+        color: var(--aicc-white);
+        padding: 60px 0;
+        text-align: center;
+    }
+
+    .aicc_stat_box h3 {
+        font-size: 3rem;
+        color: var(--aicc-main-red);
+        margin-bottom: 5px;
+    }
+
+    /* FAQ */
+    .aicc_faq_item {
+        margin-bottom: 20px;
+        background: var(--aicc-white);
+        padding: 25px;
+        border-radius: 8px;
+        border: 1px solid #eee;
+    }
+
+    .aicc_faq_item h4 {
+        color: var(--aicc-main-red);
+        margin-bottom: 10px;
+        font-size: 1.2rem;
+    }
+
+    /* Responsive */
+    @media (max-width: 1024px) {
+        .aicc_product_grid, .aicc_product_grid_8, .aicc_info_grid {
+            grid-template-columns: repeat(2, 1fr);
+        }
+    }
+
+    @media (max-width: 768px) {
+        .aicc_banner h1 { font-size: 2rem; }
+        .aicc_product_grid, .aicc_product_grid_8, .aicc_info_grid {
+            grid-template-columns: 1fr;
+        }
+        .aicc_banner { height: 350px; }
+    }

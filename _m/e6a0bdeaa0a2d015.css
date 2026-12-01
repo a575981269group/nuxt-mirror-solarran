@@ -1,0 +1,269 @@
+
+    .aicc_body_wrapper {
+        font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+        color: #333;
+        line-height: 1.6;
+        margin: 0;
+        padding: 0;
+        background-color: #f4f4f4;
+        overflow-x: hidden;
+    }
+
+    .aicc_container {
+        max-width: 1280px;
+        margin: 0 auto;
+        padding: 0 20px;
+    }
+
+    /* Banner Area */
+    .aicc_banner {
+        width: 100%;
+        height: 400px;
+        background: linear-gradient(135deg, #cc0000 0%, #800000 100%);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+        color: #fff;
+        position: relative;
+        overflow: hidden;
+    }
+
+    .aicc_banner::before {
+        content: "";
+        position: absolute;
+        top: 0; left: 0; right: 0; bottom: 0;
+        background: radial-gradient(circle, rgba(255,255,255,0.1) 0%, transparent 80%);
+        animation: aicc_pulse 8s infinite alternate;
+    }
+
+    @keyframes aicc_pulse {
+        0% { transform: scale(1); opacity: 0.5; }
+        100% { transform: scale(1.2); opacity: 0.8; }
+    }
+
+    .aicc_banner_content {
+        z-index: 2;
+    }
+
+    .aicc_banner h1 {
+        font-size: 3.5rem;
+        margin: 0;
+        text-transform: uppercase;
+        letter-spacing: 2px;
+        font-weight: 800;
+        text-shadow: 2px 2px 10px rgba(0,0,0,0.3);
+    }
+
+    .aicc_banner p {
+        font-size: 1.5rem;
+        margin-top: 15px;
+        opacity: 0.9;
+    }
+
+    /* Section Styles */
+    .aicc_section {
+        padding: 80px 0;
+        width: 100%;
+    }
+
+    .aicc_bg_white { background-color: #ffffff; }
+    .aicc_bg_grey { background-color: #f9f9f9; }
+
+    .aicc_title_area {
+        text-align: center;
+        margin-bottom: 50px;
+    }
+
+    .aicc_title_area h2 {
+        font-size: 2.5rem;
+        color: #cc0000;
+        position: relative;
+        display: inline-block;
+        padding-bottom: 10px;
+    }
+
+    .aicc_title_area h2::after {
+        content: "";
+        position: absolute;
+        width: 60px;
+        height: 4px;
+        background: #cc0000;
+        bottom: 0;
+        left: 50%;
+        transform: translateX(-50%);
+    }
+
+    /* Grid Layout for Products */
+    .aicc_product_grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+        gap: 25px;
+        margin: 40px 0;
+    }
+
+    .aicc_product_card {
+        background: #fff;
+        border: 1px solid #eee;
+        border-radius: 12px;
+        overflow: hidden;
+        transition: all 0.3s ease;
+        display: flex;
+        flex-direction: column;
+        box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+    }
+
+    .aicc_product_card:hover {
+        transform: translateY(-10px);
+        box-shadow: 0 15px 30px rgba(204,0,0,0.15);
+        border-color: #cc0000;
+    }
+
+    .aicc_product_card img {
+        width: 100%;
+        height: auto;
+        display: block;
+        object-fit: contain;
+    }
+
+    .aicc_product_info {
+        padding: 20px;
+        text-align: center;
+        flex-grow: 1;
+    }
+
+    .aicc_product_info a {
+        text-decoration: none;
+        color: #333;
+        font-weight: 600;
+        font-size: 1rem;
+        transition: color 0.3s;
+    }
+
+    .aicc_product_info a:hover {
+        color: #cc0000;
+    }
+
+    /* Content Cards (Tech Style) */
+    .aicc_feature_grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 30px;
+    }
+
+    .aicc_feature_item {
+        background: #fff;
+        padding: 40px 30px;
+        border-radius: 15px;
+        border-bottom: 5px solid #cc0000;
+        box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+        text-align: center;
+        transition: 0.3s;
+    }
+
+    .aicc_feature_item:hover {
+        background: #cc0000;
+        color: #fff;
+    }
+
+    .aicc_feature_item:hover .aicc_ico {
+        background: #fff;
+        color: #cc0000;
+    }
+
+    .aicc_ico {
+        font-size: 40px;
+        width: 80px;
+        height: 80px;
+        line-height: 80px;
+        background: #fdf2f2;
+        color: #cc0000;
+        border-radius: 50%;
+        margin: 0 auto 20px;
+        display: block;
+        transition: 0.3s;
+    }
+
+    /* Stats Counter Area */
+    .aicc_stats_grid {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 20px;
+        text-align: center;
+    }
+
+    .aicc_stat_box {
+        padding: 30px;
+        background: linear-gradient(135deg, #ffffff 0%, #f1f1f1 100%);
+        border-radius: 10px;
+        border: 1px solid #ddd;
+    }
+
+    .aicc_stat_number {
+        font-size: 3rem;
+        font-weight: 800;
+        color: #cc0000;
+        display: block;
+    }
+
+    .aicc_stat_label {
+        font-size: 1.1rem;
+        color: #666;
+        text-transform: uppercase;
+        letter-spacing: 1px;
+    }
+
+    /* Responsive adjustments */
+    @media (max-width: 1024px) {
+        .aicc_feature_grid { grid-template-columns: repeat(2, 1fr); }
+        .aicc_stats_grid { grid-template-columns: repeat(2, 1fr); }
+        .aicc_banner h1 { font-size: 2.5rem; }
+    }
+
+    @media (max-width: 768px) {
+        .aicc_feature_grid { grid-template-columns: 1fr; }
+        .aicc_stats_grid { grid-template-columns: 1fr; }
+        .aicc_product_grid { grid-template-columns: repeat(2, 1fr); }
+        .aicc_banner h1 { font-size: 2rem; }
+        .aicc_banner { height: 300px; }
+    }
+
+    /* Special Grid Handling for Orphans */
+    .aicc_product_grid > *:last-child:nth-child(4n - 3),
+    .aicc_product_grid > *:last-child:nth-child(3n - 2) {
+        grid-column: 1 / -1;
+    }
+
+    .aicc_highlight_text {
+        color: #cc0000;
+        font-weight: bold;
+        border-bottom: 2px solid #cc0000;
+    }
+
+    .aicc_image_full {
+        width: 100%;
+        max-width: 800px;
+        height: auto;
+        display: block;
+        margin: 30px auto;
+        border-radius: 15px;
+        box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    }
+
+    .aicc_text_block {
+        max-width: 1000px;
+        margin: 0 auto;
+        font-size: 1.15rem;
+        text-align: justify;
+    }
+    
+    .aicc_tag {
+        display: inline-block;
+        padding: 5px 15px;
+        background: #cc0000;
+        color: #fff;
+        border-radius: 20px;
+        font-size: 0.9rem;
+        margin-bottom: 10px;
+    }
+

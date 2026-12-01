@@ -1,0 +1,188 @@
+
+    .ps_wrapper {
+        font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+        color: #333;
+        line-height: 1.6;
+        width: 100%;
+        margin: 0;
+        padding: 0;
+    }
+
+    .ps_section {
+        margin-bottom: 30px;
+    }
+
+    .ps_title_bar {
+        background-color: #f8f8f8;
+        border-left: 5px solid #ff0000;
+        padding: 10px 15px;
+        margin: 20px 0;
+        font-size: 20px;
+        font-weight: bold;
+        color: #ff0000;
+        display: flex;
+        align-items: center;
+    }
+
+    .ps_title_bar i {
+        margin-right: 10px;
+    }
+
+    .ps_grid_info {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+        gap: 10px;
+        padding: 10px 0;
+    }
+
+    .ps_info_item {
+        display: flex;
+        border-bottom: 1px solid #eee;
+        padding: 8px 0;
+    }
+
+    .ps_info_label {
+        font-weight: bold;
+        width: 150px;
+        color: #666;
+    }
+
+    .ps_info_value {
+        flex: 1;
+        color: #333;
+    }
+
+    .ps_content_text {
+        padding: 15px 0;
+        font-size: 15px;
+    }
+
+    .ps_highlight_box {
+        border: 1px dashed #ff0000;
+        padding: 15px;
+        background-color: #fffafa;
+        border-radius: 5px;
+        margin: 15px 0;
+    }
+
+    .ps_image_gallery {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 15px;
+        justify-content: center;
+        margin: 20px 0;
+    }
+
+    .ps_image_item {
+        flex: 1;
+        min-width: 280px;
+        max-width: 600px;
+    }
+
+    .ps_image_item img {
+        width: 100%;
+        height: auto;
+        display: block;
+        border: 1px solid #ddd;
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+        border-radius: 4px;
+        transition: transform 0.3s ease;
+    }
+
+    .ps_table_container {
+        overflow-x: auto;
+        margin: 20px 0;
+    }
+
+    .ps_data_table {
+        width: 100%;
+        border-collapse: collapse;
+        border: 1px solid #eee;
+    }
+
+    .ps_data_table tr:nth-child(even) {
+        background-color: #fdfdfd;
+    }
+
+    .ps_data_table td {
+        padding: 12px 15px;
+        border: 1px solid #eee;
+        font-size: 14px;
+    }
+
+    .ps_data_table td:first-child {
+        background-color: #fff5f5;
+        font-weight: bold;
+        color: #ff0000;
+        width: 30%;
+    }
+
+    .ps_advantage_list {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+        gap: 15px;
+        margin: 20px 0;
+    }
+
+    .ps_adv_item {
+        background: #fff;
+        padding: 15px;
+        border-radius: 5px;
+        border: 1px solid #eee;
+        text-align: center;
+        border-top: 3px solid #ff0000;
+    }
+
+    .ps_adv_icon {
+        font-size: 24px;
+        margin-bottom: 10px;
+        display: block;
+    }
+
+    .ps_faq_section {
+        margin-top: 40px;
+        border-top: 2px solid #ff0000;
+        padding-top: 20px;
+    }
+
+    .ps_faq_item {
+        margin-bottom: 20px;
+    }
+
+    .ps_faq_question {
+        font-weight: bold;
+        color: #ff0000;
+        font-size: 16px;
+        margin-bottom: 5px;
+        display: flex;
+        align-items: flex-start;
+    }
+
+    .ps_faq_question::before {
+        content: "Q:";
+        margin-right: 8px;
+    }
+
+    .ps_faq_answer {
+        padding-left: 25px;
+        color: #555;
+    }
+
+    .ps_faq_answer::before {
+        content: "A:";
+        font-weight: bold;
+        margin-right: 8px;
+    }
+
+    @media (max-width: 768px) {
+        .ps_image_item {
+            min-width: 100%;
+        }
+        .ps_info_item {
+            flex-direction: column;
+        }
+        .ps_info_label {
+            width: 100%;
+            margin-bottom: 3px;
+        }
+    }

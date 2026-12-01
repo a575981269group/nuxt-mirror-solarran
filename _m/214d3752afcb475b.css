@@ -1,0 +1,196 @@
+
+    .aicc_container {
+        font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+        color: #333;
+        line-height: 1.6;
+        width: 100%;
+        margin: 0 auto;
+        background-color: #fff;
+    }
+
+    .aicc_section {
+        padding: 20px 0;
+        margin-bottom: 10px;
+    }
+
+    .aicc_title_wrapper {
+        display: flex;
+        align-items: center;
+        margin-bottom: 20px;
+        border-bottom: 2px solid #ff0000;
+        padding-bottom: 10px;
+    }
+
+    .aicc_icon {
+        width: 30px;
+        height: 30px;
+        background-color: #ff0000;
+        mask-repeat: no-repeat;
+        mask-position: center;
+        display: inline-block;
+        margin-right: 10px;
+    }
+
+    .aicc_section_h2 {
+        color: #ff0000;
+        font-size: 24px;
+        font-weight: bold;
+        margin: 0;
+        text-transform: uppercase;
+    }
+
+    /* Grid for images */
+    .aicc_image_grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+        gap: 15px;
+        margin: 20px 0;
+    }
+
+    .aicc_img_box {
+        text-align: center;
+    }
+
+    .aicc_img_box img {
+        max-width: 100%;
+        height: auto;
+        border: 1px solid #eee;
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        border-radius: 4px;
+        display: block;
+        margin: 0 auto;
+    }
+
+    .aicc_single_img_wrapper {
+        text-align: center;
+        margin: 20px 0;
+    }
+
+    .aicc_single_img_wrapper img {
+        max-width: 600px;
+        width: 100%;
+        height: auto;
+        border: 1px solid #eee;
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    }
+
+    /* Info List */
+    .aicc_info_grid {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 10px;
+        background: #f9f9f9;
+        padding: 20px;
+        border-radius: 8px;
+    }
+
+    .aicc_info_item {
+        display: flex;
+        border-bottom: 1px solid #ddd;
+        padding: 8px 0;
+    }
+
+    .aicc_info_label {
+        font-weight: bold;
+        width: 150px;
+        color: #555;
+    }
+
+    .aicc_info_value {
+        flex: 1;
+        color: #222;
+    }
+
+    /* Tables */
+    .aicc_table_container {
+        overflow-x: auto;
+        margin: 20px 0;
+    }
+
+    .aicc_table {
+        width: 100%;
+        border-collapse: collapse;
+        min-width: 600px;
+    }
+
+    .aicc_table th {
+        background-color: #ff0000;
+        color: #fff;
+        padding: 12px;
+        text-align: left;
+        border: 1px solid #cc0000;
+    }
+
+    .aicc_table td {
+        padding: 10px;
+        border: 1px solid #ddd;
+    }
+
+    .aicc_table tr:nth-child(even) {
+        background-color: #fcfcfc;
+    }
+
+    /* Features */
+    .aicc_feature_card {
+        padding: 15px;
+        border-left: 4px solid #ff0000;
+        background: #fff5f5;
+        margin-bottom: 10px;
+    }
+
+    .aicc_feature_title {
+        font-weight: bold;
+        color: #ff0000;
+        font-size: 18px;
+        margin-bottom: 5px;
+        display: block;
+    }
+
+    /* FAQ */
+    .aicc_faq_section {
+        margin-top: 40px;
+        background: #333;
+        padding: 30px;
+        border-radius: 8px;
+        color: #fff;
+    }
+
+    .aicc_faq_item {
+        margin-bottom: 20px;
+        border-bottom: 1px solid #444;
+        padding-bottom: 15px;
+    }
+
+    .aicc_faq_q {
+        font-weight: bold;
+        font-size: 18px;
+        color: #ff4d4d;
+        margin-bottom: 8px;
+        display: flex;
+        align-items: flex-start;
+    }
+
+    .aicc_faq_q::before {
+        content: "Q:";
+        margin-right: 10px;
+        color: #fff;
+    }
+
+    .aicc_faq_a {
+        color: #ccc;
+        padding-left: 30px;
+    }
+
+    @media (max-width: 768px) {
+        .aicc_info_grid {
+            grid-template-columns: 1fr;
+        }
+
+        .aicc_image_grid {
+            grid-template-columns: 1fr;
+        }
+
+        .aicc_single_img_wrapper img {
+            max-width: 100%;
+        }
+    }

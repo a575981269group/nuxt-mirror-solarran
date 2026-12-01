@@ -1,0 +1,221 @@
+
+    /* CSS Variables & Reset */
+    :root {
+        --aicc-primary: #e60012;
+        --aicc-primary-dark: #b3000e;
+        --aicc-bg-light: #ffffff;
+        --aicc-bg-grey: #f8f9fa;
+        --aicc-text-dark: #222222;
+        --aicc-text-light: #666666;
+        --aicc-transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+        --aicc-shadow: 0 10px 30px rgba(0,0,0,0.08);
+    }
+
+    .aicc_main_container {
+        font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+        line-height: 1.6;
+        color: var(--aicc-text-dark);
+        background-color: var(--aicc-bg-light);
+        margin: 0;
+        padding: 0;
+        overflow-x: hidden;
+    }
+
+    /* Layout Helpers */
+    .aicc_full_width { width: 100%; clear: both; }
+    .aicc_content_limit { max-width: 1280px; margin: 0 auto; padding: 0 20px; box-sizing: border-box; }
+
+    /* Banner Section */
+    .aicc_banner {
+        height: 400px;
+        background: linear-gradient(135deg, #e60012 0%, #8b0000 100%);
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+        color: #fff;
+        position: relative;
+        overflow: hidden;
+    }
+
+    .aicc_banner::before {
+        content: '';
+        position: absolute;
+        width: 200%;
+        height: 200%;
+        background: radial-gradient(circle, rgba(255,255,255,0.1) 0%, transparent 70%);
+        animation: aicc_rotate 20s linear infinite;
+    }
+
+    @keyframes aicc_rotate {
+        from { transform: translate(-50%, -50%) rotate(0deg); }
+        to { transform: translate(-50%, -50%) rotate(360deg); }
+    }
+
+    .aicc_banner h1 {
+        font-size: 3rem;
+        font-weight: 800;
+        margin-bottom: 15px;
+        z-index: 2;
+        text-transform: uppercase;
+        letter-spacing: 1px;
+    }
+
+    .aicc_banner p {
+        font-size: 1.2rem;
+        max-width: 800px;
+        z-index: 2;
+        opacity: 0.9;
+    }
+
+    /* Section Modules */
+    .aicc_section { padding: 80px 0; }
+    .aicc_bg_grey { background-color: var(--aicc-bg-grey); }
+    .aicc_bg_white { background-color: var(--aicc-bg-light); }
+
+    .aicc_title_area { text-align: center; margin-bottom: 50px; }
+    .aicc_title_area h2 {
+        font-size: 2.2rem;
+        color: var(--aicc-primary);
+        position: relative;
+        display: inline-block;
+        padding-bottom: 15px;
+    }
+
+    .aicc_title_area h2::after {
+        content: '';
+        position: absolute;
+        bottom: 0;
+        left: 50%;
+        transform: translateX(-50%);
+        width: 80px;
+        height: 4px;
+        background: var(--aicc-primary);
+        border-radius: 2px;
+    }
+
+    /* Product Grid */
+    .aicc_product_grid {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 20px;
+        margin: 40px 0;
+    }
+
+    .aicc_product_card {
+        background: #fff;
+        border: 1px solid #eee;
+        padding: 15px;
+        text-align: center;
+        transition: var(--aicc-transition);
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+    }
+
+    .aicc_product_card:hover {
+        transform: translateY(-10px);
+        box-shadow: var(--aicc-shadow);
+        border-color: var(--aicc-primary);
+    }
+
+    .aicc_product_card img {
+        width: 100%;
+        height: auto;
+        object-fit: cover;
+        margin-bottom: 15px;
+    }
+
+    .aicc_product_card a {
+        text-decoration: none;
+        color: var(--aicc-text-dark);
+        font-weight: 600;
+        font-size: 0.9rem;
+        transition: color 0.3s;
+    }
+
+    .aicc_product_card:hover a { color: var(--aicc-primary); }
+
+    /* Feature Grid (3-5 items) */
+    .aicc_feature_grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+        gap: 30px;
+    }
+
+    .aicc_feature_item {
+        background: #fff;
+        padding: 40px 30px;
+        border-radius: 4px;
+        box-shadow: 0 5px 15px rgba(0,0,0,0.03);
+        border-bottom: 3px solid transparent;
+        transition: var(--aicc-transition);
+        text-align: center;
+    }
+
+    .aicc_feature_item:hover {
+        border-bottom-color: var(--aicc-primary);
+        transform: translateY(-5px);
+    }
+
+    .aicc_ico {
+        font-size: 40px;
+        color: var(--aicc-primary);
+        margin-bottom: 20px;
+        display: block;
+    }
+
+    /* Counter / Stats */
+    .aicc_stats_container {
+        display: flex;
+        justify-content: space-around;
+        flex-wrap: wrap;
+        padding: 50px 0;
+        background: #222;
+        color: #fff;
+    }
+
+    .aicc_stat_box {
+        text-align: center;
+        padding: 20px;
+        flex: 1;
+        min-width: 200px;
+    }
+
+    .aicc_stat_number {
+        font-size: 2.5rem;
+        font-weight: 800;
+        color: var(--aicc-primary);
+        display: block;
+    }
+
+    /* Content Styling */
+    .aicc_text_content { font-size: 1.05rem; color: var(--aicc-text-light); }
+    .aicc_highlight { color: var(--aicc-primary); font-weight: 700; }
+    .aicc_img_wrap { text-align: center; margin: 30px 0; }
+    .aicc_img_wrap img { max-width: 100%; height: auto; border-radius: 8px; box-shadow: var(--aicc-shadow); }
+
+    /* Responsive */
+    @media (max-width: 1024px) {
+        .aicc_product_grid { grid-template-columns: repeat(3, 1fr); }
+    }
+
+    @media (max-width: 768px) {
+        .aicc_product_grid { grid-template-columns: repeat(2, 1fr); }
+        .aicc_banner h1 { font-size: 2rem; }
+        .aicc_banner { height: 300px; }
+    }
+
+    @media (max-width: 480px) {
+        .aicc_product_grid { grid-template-columns: repeat(1, 1fr); }
+    }
+
+    /* Fill row logic for grid */
+    .aicc_feature_grid > :last-child:nth-child(3n-2) {
+        grid-column: span 3;
+    }
+    @media (min-width: 1200px) {
+         .aicc_feature_grid { grid-template-columns: repeat(4, 1fr); }
+         .aicc_feature_grid > :last-child:nth-child(4n-3) { grid-column: span 4; }
+    }

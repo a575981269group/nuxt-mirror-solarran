@@ -1,0 +1,68 @@
+
+    .aicc_body_wrap { font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; color: #333; line-height: 1.6; margin: 0; padding: 0; background-color: #fff; overflow-x: hidden; }
+    .aicc_container { max-width: 1280px; margin: 0 auto; padding: 0 20px; box-sizing: border-box; }
+    .aicc_full_bg { width: 100%; box-sizing: border-box; }
+    .aicc_bg_white { background-color: #ffffff; }
+    .aicc_bg_grey { background-color: #f7f7f7; }
+    
+    /* Banner Section */
+    .aicc_banner { height: 400px; width: 100%; position: relative; overflow: hidden; display: flex; align-items: center; justify-content: center; text-align: center; color: #fff; background: linear-gradient(135deg, #d32f2f 0%, #ff5252 50%, #b71c1c 100%); background-size: 400% 400%; animation: aicc_gradientBG 15s ease infinite; }
+    @keyframes aicc_gradientBG { 0% { background-position: 0% 50%; } 50% { background-position: 100% 50%; } 100% { background-position: 0% 50%; } }
+    .aicc_banner_content { z-index: 2; max-width: 1000px; }
+    .aicc_banner h1 { font-size: 3.5rem; margin-bottom: 15px; font-weight: 800; text-transform: uppercase; letter-spacing: 2px; text-shadow: 2px 2px 10px rgba(0,0,0,0.3); }
+    .aicc_banner p { font-size: 1.4rem; font-weight: 300; opacity: 0.9; }
+
+    /* Section Styles */
+    .aicc_section { padding: 80px 0; }
+    .aicc_header_group { text-align: center; margin-bottom: 50px; }
+    .aicc_header_group h2 { font-size: 2.5rem; color: #b71c1c; position: relative; padding-bottom: 15px; display: inline-block; }
+    .aicc_header_group h2::after { content: ''; width: 60px; height: 4px; background: #d32f2f; position: absolute; bottom: 0; left: 50%; transform: translateX(-50%); border-radius: 2px; }
+    .aicc_header_group i { font-size: 3rem; color: #d32f2f; display: block; margin-bottom: 15px; }
+
+    /* Grid Layouts */
+    .aicc_product_grid { display: grid; gap: 25px; margin: 30px 0; }
+    .aicc_grid_4 { grid-template-columns: repeat(4, 1fr); }
+    .aicc_grid_responsive { grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); }
+    
+    .aicc_card { background: #fff; border: 1px solid #eee; border-radius: 12px; padding: 20px; transition: all 0.3s ease; display: flex; flex-direction: column; align-items: center; text-align: center; box-shadow: 0 4px 15px rgba(0,0,0,0.05); position: relative; overflow: hidden; }
+    .aicc_card:hover { transform: translateY(-10px); box-shadow: 0 12px 30px rgba(211, 47, 47, 0.15); border-color: #d32f2f; }
+    .aicc_card::before { content: ''; position: absolute; top: 0; left: 0; width: 100%; height: 4px; background: #d32f2f; transform: scaleX(0); transition: transform 0.3s ease; transform-origin: left; }
+    .aicc_card:hover::before { transform: scaleX(1); }
+    
+    .aicc_card img { max-width: 100%; height: auto; border-radius: 8px; margin-bottom: 15px; transition: transform 0.3s ease; }
+    .aicc_card:hover img { transform: scale(1.05); }
+    .aicc_card a { text-decoration: none; color: #333; font-weight: 600; font-size: 1rem; margin-top: 10px; display: block; min-height: 50px; }
+    .aicc_card a:hover { color: #d32f2f; }
+
+    /* Norway Context & Text Sections */
+    .aicc_text_block { font-size: 1.1rem; line-height: 1.8; color: #555; text-align: justify; }
+    .aicc_feature_icon { font-size: 2.5rem; color: #d32f2f; margin-bottom: 20px; }
+    
+    /* Stats Counters */
+    .aicc_stats_grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; text-align: center; margin: 40px 0; }
+    .aicc_stat_item { padding: 30px; background: #b71c1c; color: #fff; border-radius: 15px; box-shadow: 0 5px 15px rgba(183, 28, 28, 0.3); }
+    .aicc_stat_num { font-size: 2.5rem; font-weight: 800; display: block; }
+    .aicc_stat_label { font-size: 0.9rem; text-transform: uppercase; letter-spacing: 1px; }
+
+    /* Button */
+    .aicc_btn_wrap { text-align: center; margin: 50px 0; }
+    .aicc_btn { display: inline-block; background: #d32f2f; color: #fff; padding: 18px 45px; font-size: 1.2rem; font-weight: 700; text-decoration: none; border-radius: 50px; transition: all 0.3s ease; box-shadow: 0 10px 20px rgba(211, 47, 47, 0.3); border: 2px solid transparent; }
+    .aicc_btn:hover { background: #fff; color: #d32f2f; border-color: #d32f2f; transform: scale(1.05); }
+
+    /* Visual Elements */
+    .aicc_highlight { color: #d32f2f; font-weight: 700; border-bottom: 2px dashed #d32f2f; }
+    .aicc_image_box { margin: 40px 0; text-align: center; }
+    .aicc_image_box img { max-width: 100%; height: auto; border-radius: 15px; box-shadow: 0 10px 30px rgba(0,0,0,0.1); }
+
+    /* Grid Orphan Fix */
+    .aicc_product_grid > *:last-child:nth-child(odd):not(:first-child) { grid-column: span 1; }
+    @media (max-width: 1024px) {
+        .aicc_grid_4 { grid-template-columns: repeat(2, 1fr); }
+        .aicc_banner h1 { font-size: 2.2rem; }
+        .aicc_stats_grid { grid-template-columns: repeat(2, 1fr); }
+    }
+    @media (max-width: 768px) {
+        .aicc_grid_4, .aicc_grid_responsive { grid-template-columns: 1fr; }
+        .aicc_stats_grid { grid-template-columns: 1fr; }
+        .aicc_banner { height: 300px; }
+    }

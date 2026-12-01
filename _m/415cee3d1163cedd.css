@@ -1,0 +1,172 @@
+
+    .aicc_container {
+        font-family: Arial, Helvetica, sans-serif;
+        color: #333;
+        line-height: 1.6;
+        width: 100%;
+        margin: 0;
+        padding: 0;
+        background-color: #fff;
+    }
+
+    .aicc_section {
+        padding: 20px 0;
+        border-bottom: 1px solid #eee;
+    }
+
+    .aicc_title_box {
+        display: flex;
+        align-items: center;
+        margin-bottom: 15px;
+        padding-left: 10px;
+        border-left: 5px solid #e60012;
+    }
+
+    .aicc_title_icon {
+        font-size: 24px;
+        margin-right: 10px;
+        color: #e60012;
+    }
+
+    .aicc_h2 {
+        font-size: 22px;
+        color: #e60012;
+        margin: 0;
+        font-weight: bold;
+        text-transform: uppercase;
+    }
+
+    .aicc_info_grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+        gap: 10px;
+        padding: 10px;
+    }
+
+    .aicc_info_item {
+        display: flex;
+        border-bottom: 1px solid #f5f5f5;
+        padding: 8px 0;
+    }
+
+    .aicc_info_label {
+        font-weight: bold;
+        width: 180px;
+        color: #666;
+        flex-shrink: 0;
+    }
+
+    .aicc_info_value {
+        color: #333;
+    }
+
+    .aicc_img_container {
+        text-align: center;
+        padding: 15px 0;
+    }
+
+    .aicc_single_img {
+        max-width: 600px;
+        width: 100%;
+        height: auto;
+        border-radius: 4px;
+        box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        border: 1px solid #eee;
+        display: inline-block;
+    }
+
+    .aicc_img_gallery {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+        justify-content: center;
+        padding: 15px 0;
+    }
+
+    .aicc_gallery_item {
+        flex: 1;
+        min-width: 250px;
+        max-width: 45%;
+        height: auto;
+        border: 1px solid #eee;
+        box-shadow: 0 2px 5px rgba(0,0,0,0.08);
+    }
+
+    .aicc_table_wrapper {
+        overflow-x: auto;
+        margin: 20px 0;
+    }
+
+    .aicc_table {
+        width: 100%;
+        border-collapse: collapse;
+        min-width: 800px;
+        font-size: 13px;
+    }
+
+    .aicc_table th, .aicc_table td {
+        border: 1px solid #ddd;
+        padding: 10px;
+        text-align: left;
+    }
+
+    .aicc_table tr:nth-child(even) {
+        background-color: #f9f9f9;
+    }
+
+    .aicc_table tr:hover {
+        background-color: #fff0f0;
+    }
+
+    .aicc_feature_list {
+        padding: 15px;
+        list-style: none;
+    }
+
+    .aicc_feature_item {
+        display: flex;
+        align-items: flex-start;
+        margin-bottom: 12px;
+    }
+
+    .aicc_feature_icon {
+        color: #e60012;
+        margin-right: 10px;
+        font-weight: bold;
+    }
+
+    .aicc_faq_section {
+        background-color: #fcfcfc;
+        padding: 20px;
+        margin-top: 30px;
+    }
+
+    .aicc_faq_item {
+        margin-bottom: 15px;
+        border-bottom: 1px dashed #ccc;
+        padding-bottom: 10px;
+    }
+
+    .aicc_faq_q {
+        font-weight: bold;
+        color: #e60012;
+        display: block;
+        margin-bottom: 5px;
+    }
+
+    .aicc_faq_a {
+        color: #555;
+        font-size: 14px;
+    }
+
+    @media (max-width: 768px) {
+        .aicc_info_grid {
+            grid-template-columns: 1fr;
+        }
+        .aicc_gallery_item {
+            max-width: 100%;
+        }
+        .aicc_info_label {
+            width: 140px;
+        }
+    }

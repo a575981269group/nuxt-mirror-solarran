@@ -1,0 +1,60 @@
+
+    .aicc_main_body { font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; color: #333; line-height: 1.6; overflow-x: hidden; margin: 0; padding: 0; background-color: #fff; }
+    .aicc_full_width { width: 100%; margin: 0 auto; }
+    .aicc_content_center { max-width: 1280px; margin: 0 auto; padding: 40px 20px; text-align: center; }
+    
+    /* Banner Styles */
+    .aicc_banner { height: 400px; width: 100%; background: linear-gradient(-45deg, #ee7752, #e73c7e, #23a6d5, #23d5ab); background-size: 400% 400%; animation: aicc_gradient 15s ease infinite; display: flex; flex-direction: column; justify-content: center; align-items: center; color: #fff; text-align: center; }
+    @keyframes aicc_gradient { 0% { background-position: 0% 50%; } 50% { background-position: 100% 50%; } 100% { background-position: 0% 50%; } }
+    .aicc_banner h1 { font-size: 3rem; margin-bottom: 10px; text-shadow: 2px 2px 4px rgba(0,0,0,0.3); }
+    .aicc_banner p { font-size: 1.5rem; opacity: 0.9; }
+
+    /* Layout Sections */
+    .aicc_bg_white { background-color: #ffffff; width: 100%; }
+    .aicc_bg_gray { background-color: #f8f9fa; width: 100%; }
+    .aicc_bg_red { background: linear-gradient(135deg, #d32f2f 0%, #b71c1c 100%); color: #fff; }
+
+    /* Grid System */
+    .aicc_product_grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 25px; margin: 30px 0; }
+    .aicc_bottom_grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 25px; margin: 30px 0; }
+    .aicc_item_card { background: #fff; border: 1px solid #eee; border-radius: 12px; padding: 15px; transition: all 0.3s ease; display: flex; flex-direction: column; align-items: center; box-shadow: 0 4px 6px rgba(0,0,0,0.05); position: relative; overflow: hidden; }
+    .aicc_item_card:hover { transform: translateY(-10px); box-shadow: 0 12px 24px rgba(211, 47, 47, 0.15); border-color: #d32f2f; }
+    .aicc_item_card img { width: 100%; height: auto; border-radius: 8px; transition: 0.3s; }
+    .aicc_item_card a { text-decoration: none; color: #333; font-weight: 600; font-size: 0.95rem; margin-top: 15px; display: block; }
+    .aicc_item_card a:hover { color: #d32f2f; }
+
+    /* Responsive Grid Adjustments */
+    @media (max-width: 1024px) {
+        .aicc_product_grid, .aicc_bottom_grid { grid-template-columns: repeat(2, 1fr); }
+    }
+    @media (max-width: 600px) {
+        .aicc_product_grid, .aicc_bottom_grid { grid-template-columns: repeat(1, 1fr); }
+        .aicc_banner h1 { font-size: 1.8rem; }
+    }
+    
+    /* Ensure no orphans in bottom grid */
+    .aicc_bottom_grid > *:last-child:nth-child(odd):not(:nth-child(4n)) {
+        grid-column: span 1;
+    }
+
+    /* Tech Icons & Typography */
+    .aicc_title_icon { font-size: 2.5rem; color: #d32f2f; margin-bottom: 15px; display: block; }
+    .aicc_section_title { font-size: 2.2rem; color: #b71c1c; margin-bottom: 25px; position: relative; padding-bottom: 10px; }
+    .aicc_section_title::after { content: ''; position: absolute; bottom: 0; left: 50%; transform: translateX(-50%); width: 80px; height: 3px; background: #d32f2f; }
+    .aicc_text_block { text-align: left; font-size: 1.1rem; color: #555; }
+    .aicc_highlight { color: #d32f2f; font-weight: bold; border-bottom: 2px solid rgba(211, 47, 47, 0.2); }
+
+    /* Buttons */
+    .aicc_btn { display: inline-block; padding: 15px 40px; background: #d32f2f; color: #fff; text-decoration: none; border-radius: 50px; font-weight: bold; transition: 0.3s; box-shadow: 0 4px 15px rgba(211, 47, 47, 0.4); margin-top: 20px; }
+    .aicc_btn:hover { background: #b71c1c; transform: scale(1.05); box-shadow: 0 6px 20px rgba(211, 47, 47, 0.6); }
+
+    /* Counter Section */
+    .aicc_stat_container { display: flex; justify-content: space-around; flex-wrap: wrap; margin: 40px 0; }
+    .aicc_stat_item { padding: 20px; min-width: 200px; }
+    .aicc_stat_number { font-size: 2.5rem; font-weight: 800; color: #d32f2f; display: block; }
+    .aicc_stat_label { font-size: 1rem; color: #777; text-transform: uppercase; letter-spacing: 1px; }
+
+    /* SEO Article Styling */
+    .aicc_article_content { max-width: 1100px; margin: 0 auto; text-align: justify; }
+    .aicc_article_content h2 { color: #222; margin-top: 40px; display: flex; align-items: center; gap: 10px; }
+    .aicc_article_content h2::before { content: "▹"; color: #d32f2f; font-size: 1.5rem; }

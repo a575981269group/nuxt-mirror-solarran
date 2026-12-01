@@ -1,0 +1,279 @@
+
+    /* CSS Variable Definitions */
+    :root {
+        --aicc-primary-red: #e60012;
+        --aicc-dark-red: #b3000e;
+        --aicc-light-red: #ffedee;
+        --aicc-bg-gray: #f8f9fa;
+        --aicc-bg-white: #ffffff;
+        --aicc-text-dark: #333333;
+        --aicc-text-light: #666666;
+        --aicc-transition: all 0.3s ease;
+    }
+
+    /* Reset & Base Styles */
+    .aicc_main_container {
+        font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+        line-height: 1.6;
+        color: var(--aicc-text-dark);
+        margin: 0;
+        padding: 0;
+        overflow-x: hidden;
+    }
+
+    /* Banner Section */
+    .aicc_banner {
+        width: 100%;
+        height: 400px;
+        background: linear-gradient(135deg, #e60012 0%, #7a000a 100%);
+        position: relative;
+        overflow: hidden;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+        color: white;
+    }
+
+    .aicc_banner::before {
+        content: '';
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background-image: radial-gradient(circle, rgba(255, 255, 255, 0.1) 1px, transparent 1px);
+        background-size: 30px 30px;
+        animation: aicc_pulse 10s linear infinite;
+    }
+
+    @keyframes aicc_pulse {
+        0% { transform: scale(1); opacity: 0.3; }
+        50% { transform: scale(1.1); opacity: 0.5; }
+        100% { transform: scale(1); opacity: 0.3; }
+    }
+
+    .aicc_banner_content {
+        max-width: 1280px;
+        z-index: 2;
+        padding: 0 20px;
+    }
+
+    .aicc_banner h1 {
+        font-size: 3rem;
+        margin-bottom: 20px;
+        font-weight: 800;
+        text-transform: uppercase;
+        letter-spacing: 1px;
+        text-shadow: 2px 2px 10px rgba(0,0,0,0.3);
+    }
+
+    .aicc_banner p {
+        font-size: 1.25rem;
+        font-weight: 300;
+        opacity: 0.9;
+    }
+
+    /* Layout Wrapper */
+    .aicc_section {
+        width: 100%;
+        padding: 80px 0;
+    }
+
+    .aicc_section_gray {
+        background-color: var(--aicc-bg-gray);
+    }
+
+    .aicc_section_white {
+        background-color: var(--aicc-bg-white);
+    }
+
+    .aicc_inner {
+        max-width: 1280px;
+        margin: 0 auto;
+        padding: 0 20px;
+    }
+
+    /* Titles & Icons */
+    .aicc_title_wrapper {
+        text-align: center;
+        margin-bottom: 50px;
+    }
+
+    .aicc_title_wrapper h2 {
+        font-size: 2.2rem;
+        color: var(--aicc-primary-red);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .aicc_title_wrapper h2::before, .aicc_title_wrapper h2::after {
+        content: "";
+        height: 2px;
+        width: 50px;
+        background: linear-gradient(to right, transparent, var(--aicc-primary-red));
+    }
+
+    .aicc_icon {
+        font-size: 2.5rem;
+        margin-bottom: 10px;
+    }
+
+    /* Product Grid Styles */
+    .aicc_product_grid {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 20px;
+        list-style: none;
+        padding: 0;
+        margin: 40px 0;
+    }
+
+    .aicc_product_grid li {
+        background: #fff;
+        border: 1px solid #eee;
+        padding: 15px;
+        text-align: center;
+        transition: var(--aicc-transition);
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        border-radius: 8px;
+    }
+
+    .aicc_product_grid li:hover {
+        box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+        transform: translateY(-5px);
+        border-color: var(--aicc-primary-red);
+    }
+
+    .aicc_product_grid img {
+        max-width: 100%;
+        height: auto;
+        border-radius: 4px;
+        margin-bottom: 15px;
+    }
+
+    .aicc_product_grid a {
+        text-decoration: none;
+        color: var(--aicc-text-dark);
+        font-size: 0.9rem;
+        font-weight: 600;
+        display: block;
+        transition: var(--aicc-transition);
+    }
+
+    .aicc_product_grid a:hover {
+        color: var(--aicc-primary-red);
+    }
+
+    /* Grid Layout for Features */
+    .aicc_feature_grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+        gap: 30px;
+    }
+
+    .aicc_card {
+        background: white;
+        padding: 40px 30px;
+        border-radius: 12px;
+        box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+        border: 1px solid transparent;
+        transition: var(--aicc-transition);
+        position: relative;
+        overflow: hidden;
+    }
+
+    .aicc_card:hover {
+        border-color: var(--aicc-primary-red);
+        transform: translateY(-10px);
+    }
+
+    .aicc_card::after {
+        content: '';
+        position: absolute;
+        bottom: 0;
+        right: 0;
+        width: 50px;
+        height: 50px;
+        background: linear-gradient(135deg, transparent 50%, var(--aicc-light-red) 50%);
+        opacity: 0.5;
+    }
+
+    /* Stats Counter Effect */
+    .aicc_stat_container {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 20px;
+        text-align: center;
+        margin: 50px 0;
+    }
+
+    .aicc_stat_item {
+        padding: 30px;
+        background: var(--aicc-primary-red);
+        color: white;
+        border-radius: 10px;
+    }
+
+    .aicc_stat_number {
+        font-size: 2.5rem;
+        font-weight: 800;
+        display: block;
+    }
+
+    .aicc_stat_label {
+        font-size: 1rem;
+        text-transform: uppercase;
+        opacity: 0.9;
+    }
+
+    /* Content Typography */
+    .aicc_content_text {
+        font-size: 1.1rem;
+        color: var(--aicc-text-light);
+        margin-bottom: 25px;
+        text-align: justify;
+    }
+
+    .aicc_highlight {
+        color: var(--aicc-primary-red);
+        font-weight: 700;
+        border-bottom: 2px solid var(--aicc-primary-red);
+    }
+
+    /* Responsive adjustments */
+    @media (max-width: 1024px) {
+        .aicc_product_grid { grid-template-columns: repeat(3, 1fr); }
+        .aicc_stat_container { grid-template-columns: repeat(2, 1fr); }
+    }
+
+    @media (max-width: 768px) {
+        .aicc_banner h1 { font-size: 2rem; }
+        .aicc_product_grid { grid-template-columns: repeat(2, 1fr); }
+        .aicc_feature_grid { grid-template-columns: 1fr; }
+        .aicc_inner { padding: 0 15px; }
+    }
+
+    @media (max-width: 480px) {
+        .aicc_product_grid { grid-template-columns: 1fr; }
+        .aicc_stat_container { grid-template-columns: 1fr; }
+    }
+
+    /* Grid Orphan Logic: Ensure no single item left alone */
+    .aicc_product_grid li:last-child:nth-child(4n+1) {
+        grid-column: 1 / -1;
+    }
+    
+    .aicc_img_center {
+        display: block;
+        margin: 30px auto;
+        max-width: 100%;
+        height: auto;
+        box-shadow: 0 10px 40px rgba(0,0,0,0.1);
+        border-radius: 8px;
+    }

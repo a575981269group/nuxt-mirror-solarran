@@ -1,0 +1,93 @@
+
+  .solar-bypass-table-wrap {
+    width: 100%;
+    max-width: 1100px;
+    margin: 20px auto;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 12pt;
+    color: #24313a;
+  }
+
+  .solar-bypass-table-title {
+    margin: 0 0 16px;
+    padding: 16px 20px;
+    background: linear-gradient(135deg, #0f766e, #15803d);
+    color: #ffffff;
+    font-size: 12pt;
+    font-weight: bold;
+    line-height: 1.5;
+    text-align: center;
+    border-radius: 10px 10px 0 0;
+    box-shadow: 0 4px 12px rgba(15, 118, 110, 0.18);
+  }
+
+  .solar-bypass-table-scroll {
+    overflow-x: auto;
+    border-radius: 0 0 10px 10px;
+    box-shadow: 0 4px 14px rgba(36, 49, 58, 0.12);
+  }
+
+  .solar-bypass-table {
+    width: 100%;
+    min-width: 900px;
+    border-collapse: collapse;
+    background: #ffffff;
+    font-size: 12pt;
+  }
+
+  .solar-bypass-table th {
+    padding: 13px 12px;
+    background: #e8f5e9;
+    color: #14532d;
+    font-weight: bold;
+    text-align: left;
+    vertical-align: middle;
+    border: 1px solid #c8e6c9;
+  }
+
+  .solar-bypass-table td {
+    padding: 13px 12px;
+    line-height: 1.5;
+    vertical-align: top;
+    border: 1px solid #dce7df;
+  }
+
+  .solar-bypass-table tbody tr:nth-child(even) {
+    background: #f7fbf8;
+  }
+
+  .solar-bypass-table tbody tr:hover {
+    background: #eef9f0;
+  }
+
+  .solar-bypass-table .reason {
+    width: 5%;
+    color: #15803d;
+    font-weight: bold;
+    text-align: center;
+  }
+
+  .solar-bypass-table .topic {
+    width: 18%;
+    color: #134e4a;
+    font-weight: bold;
+  }
+
+  .solar-bypass-table .mechanism {
+    width: 28%;
+  }
+
+  .solar-bypass-table .benefit {
+    width: 24%;
+  }
+
+  .solar-bypass-table .design {
+    width: 25%;
+  }
+
+  .solar-bypass-note {
+    margin-top: 12px;
+    color: #52616b;
+    font-size: 12pt;
+    line-height: 1.5;
+  }

@@ -1,0 +1,25 @@
+
+.aicc_container { font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; color: #333; line-height: 1.6; width: 100%; margin: 0; padding: 0; box-sizing: border-box; }
+.aicc_section { padding: 20px 0; border-bottom: 1px solid #eee; }
+.aicc_title_box { display: flex; align-items: center; margin-bottom: 20px; border-left: 5px solid #e60012; padding-left: 15px; }
+.aicc_title_text { font-size: 24px; font-weight: bold; color: #e60012; text-transform: uppercase; }
+.aicc_icon { margin-right: 10px; font-size: 24px; color: #e60012; }
+.aicc_table { width: 100%; border-collapse: collapse; margin-bottom: 20px; border: 1px solid #ddd; }
+.aicc_table td { padding: 12px; border: 1px solid #ddd; }
+.aicc_table tr:nth-child(even) { background-color: #f9f9f9; }
+.aicc_label { font-weight: bold; background-color: #f2f2f2; width: 30%; color: #555; }
+.aicc_image_grid { display: flex; flex-wrap: wrap; gap: 15px; justify-content: center; margin: 20px 0; }
+.aicc_image_item { flex: 1; min-width: 280px; max-width: 45%; }
+.aicc_single_img { max-width: 600px; width: 100%; height: auto; display: block; margin: 10px 0; border: 1px solid #ddd; box-shadow: 0 4px 8px rgba(0,0,0,0.1); border-radius: 4px; }
+.aicc_grid_img { width: 100%; height: auto; border: 1px solid #ddd; box-shadow: 0 4px 8px rgba(0,0,0,0.1); border-radius: 4px; }
+.aicc_feature_list { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px; margin-top: 20px; }
+.aicc_feature_card { padding: 20px; border: 1px solid #eee; border-top: 3px solid #e60012; background: #fff; box-shadow: 0 2px 5px rgba(0,0,0,0.05); }
+.aicc_feature_card b { color: #e60012; display: block; margin-bottom: 8px; font-size: 18px; }
+.aicc_highlight { color: #e60012; font-weight: bold; }
+.aicc_faq_wrap { background-color: #fdf2f2; padding: 30px 20px; margin-top: 40px; }
+.aicc_faq_item { margin-bottom: 20px; background: #fff; padding: 15px; border-radius: 5px; box-shadow: 0 2px 4px rgba(0,0,0,0.05); }
+.aicc_faq_q { font-weight: bold; color: #e60012; cursor: pointer; display: flex; align-items: center; margin-bottom: 10px; font-size: 16px; }
+.aicc_faq_q::before { content: 'Q:'; margin-right: 10px; background: #e60012; color: #fff; padding: 2px 6px; border-radius: 3px; font-size: 12px; }
+.aicc_faq_a { padding-left: 32px; font-size: 14px; color: #555; }
+.aicc_comparison { background: #fff; border: 2px dashed #e60012; padding: 20px; margin: 20px 0; border-radius: 8px; }
+@media (max-width: 768px) { .aicc_image_item { max-width: 100%; } .aicc_label { width: 40%; } .aicc_container { padding: 10px; } }

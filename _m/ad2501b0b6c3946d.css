@@ -1,0 +1,201 @@
+
+    .aicc_container {
+        font-family: 'Roboto', Arial, sans-serif;
+        color: #333;
+        line-height: 1.6;
+        width: 100%;
+        margin: 0;
+        padding: 0;
+        background-color: #fff;
+    }
+
+    .aicc_section {
+        padding: 20px 0;
+        border-bottom: 1px solid #eee;
+    }
+
+    .aicc_title_wrapper {
+        display: flex;
+        align-items: center;
+        margin-bottom: 20px;
+        border-left: 5px solid #e60012;
+        padding-left: 15px;
+    }
+
+    .aicc_h2 {
+        color: #e60012;
+        font-size: 24px;
+        margin: 0;
+        text-transform: uppercase;
+        font-weight: bold;
+    }
+
+    .aicc_icon {
+        width: 30px;
+        height: 30px;
+        margin-right: 10px;
+        fill: #e60012;
+    }
+
+    /* Grid for basic info */
+    .aicc_info_grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+        gap: 15px;
+        margin-bottom: 20px;
+    }
+
+    .aicc_info_item {
+        display: flex;
+        border-bottom: 1px solid #f5f5f5;
+        padding: 8px 0;
+    }
+
+    .aicc_label {
+        font-weight: bold;
+        width: 150px;
+        color: #666;
+    }
+
+    .aicc_value {
+        flex: 1;
+        color: #000;
+    }
+
+    /* Features List */
+    .aicc_feature_list {
+        list-style: none;
+        padding: 0;
+    }
+
+    .aicc_feature_item {
+        position: relative;
+        padding-left: 30px;
+        margin-bottom: 12px;
+        font-size: 16px;
+    }
+
+    .aicc_feature_item::before {
+        content: '✓';
+        position: absolute;
+        left: 0;
+        color: #e60012;
+        font-weight: bold;
+        font-size: 20px;
+    }
+
+    /* Image Layout */
+    .aicc_image_row {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 20px;
+        justify-content: center;
+        margin: 20px 0;
+    }
+
+    .aicc_img_wrapper {
+        flex: 1;
+        min-width: 250px;
+        max-width: 600px;
+    }
+
+    .aicc_img {
+        width: 100%;
+        height: auto;
+        display: block;
+        border: 1px solid #ddd;
+        box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        border-radius: 4px;
+        transition: transform 0.3s;
+    }
+
+    .aicc_img:hover {
+        transform: scale(1.02);
+    }
+
+    .aicc_img_caption {
+        text-align: center;
+        margin-top: 10px;
+        font-weight: bold;
+        color: #e60012;
+    }
+
+    /* Table Styling */
+    .aicc_table_container {
+        overflow-x: auto;
+        margin: 20px 0;
+    }
+
+    .aicc_table {
+        width: 100%;
+        border-collapse: collapse;
+        min-width: 800px;
+    }
+
+    .aicc_table th, .aicc_table td {
+        border: 1px solid #ddd;
+        padding: 12px;
+        text-align: center;
+        font-size: 14px;
+    }
+
+    .aicc_table tr:nth-child(even) {
+        background-color: #fcfcfc;
+    }
+
+    .aicc_table tr:hover {
+        background-color: #fff0f0;
+    }
+
+    .aicc_table_header {
+        background-color: #e60012;
+        color: #ffffff;
+        font-weight: bold;
+    }
+
+    /* FAQ Section */
+    .aicc_faq_container {
+        margin-top: 40px;
+        background-color: #f9f9f9;
+        padding: 30px;
+        border-radius: 8px;
+    }
+
+    .aicc_faq_item {
+        margin-bottom: 20px;
+    }
+
+    .aicc_faq_q {
+        font-weight: bold;
+        color: #e60012;
+        font-size: 18px;
+        margin-bottom: 8px;
+        display: flex;
+        align-items: center;
+    }
+
+    .aicc_faq_q::before {
+        content: "Q:";
+        margin-right: 10px;
+        font-size: 20px;
+    }
+
+    .aicc_faq_a {
+        padding-left: 32px;
+        color: #444;
+    }
+
+    /* Mobile Responsive */
+    @media (max-width: 768px) {
+        .aicc_img_wrapper {
+            flex: 1 1 100%;
+            max-width: 100%;
+        }
+        .aicc_label {
+            width: 120px;
+            font-size: 13px;
+        }
+        .aicc_value {
+            font-size: 13px;
+        }
+    }

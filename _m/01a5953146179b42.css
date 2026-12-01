@@ -1,0 +1,255 @@
+
+    :root {
+        --aicc-primary: #e60012;
+        --aicc-primary-dark: #b3000e;
+        --aicc-bg-white: #ffffff;
+        --aicc-bg-grey: #f8f9fa;
+        --aicc-text-dark: #222222;
+        --aicc-text-light: #666666;
+        --aicc-shadow: 0 10px 30px rgba(0,0,0,0.1);
+        --aicc-gradient: linear-gradient(135deg, #e60012 0%, #8b0000 100%);
+    }
+
+    .aicc_wrapper {
+        font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+        line-height: 1.6;
+        color: var(--aicc-text-dark);
+        margin: 0;
+        padding: 0;
+        overflow-x: hidden;
+    }
+
+    /* Banner Section */
+    .aicc_banner {
+        width: 100%;
+        height: 400px;
+        background: var(--aicc-gradient);
+        background-size: 400% 400%;
+        animation: aicc_gradientBG 15s ease infinite;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+        color: #fff;
+        padding: 0 20px;
+        position: relative;
+    }
+
+    @keyframes aicc_gradientBG {
+        0% { background-position: 0% 50%; }
+        50% { background-position: 100% 50%; }
+        100% { background-position: 0% 50%; }
+    }
+
+    .aicc_banner h1 {
+        font-size: 3rem;
+        font-weight: 800;
+        margin-bottom: 20px;
+        max-width: 1280px;
+        text-transform: uppercase;
+        letter-spacing: 1px;
+    }
+
+    .aicc_banner p {
+        font-size: 1.25rem;
+        max-width: 800px;
+        opacity: 0.9;
+    }
+
+    /* Main Container */
+    .aicc_main_content {
+        max-width: 1280px;
+        margin: 0 auto;
+        padding: 60px 20px;
+    }
+
+    .aicc_section_full {
+        width: 100%;
+        padding: 80px 0;
+    }
+
+    .aicc_bg_grey { background-color: var(--aicc-bg-grey); }
+    .aicc_bg_white { background-color: var(--aicc-bg-white); }
+
+    /* Grid Layouts */
+    .aicc_product_grid {
+        display: grid;
+        gap: 25px;
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+        margin-bottom: 40px;
+    }
+
+    /* Ensure no orphan items & responsive alignment */
+    .aicc_product_grid_top {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 20px;
+    }
+
+    .aicc_product_grid_bottom {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 20px;
+    }
+
+    .aicc_card {
+        background: #fff;
+        border: 1px solid #eee;
+        border-radius: 12px;
+        padding: 20px;
+        text-align: center;
+        transition: all 0.3s ease;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+        position: relative;
+        overflow: hidden;
+    }
+
+    .aicc_card:hover {
+        transform: translateY(-10px);
+        box-shadow: var(--aicc-shadow);
+        border-color: var(--aicc-primary);
+    }
+
+    .aicc_card img {
+        max-width: 100%;
+        height: auto;
+        object-fit: contain;
+        margin-bottom: 15px;
+    }
+
+    .aicc_card a {
+        color: var(--aicc-text-dark);
+        text-decoration: none;
+        font-weight: 600;
+        font-size: 0.95rem;
+        display: block;
+        margin-top: 10px;
+    }
+
+    .aicc_card a:hover { color: var(--aicc-primary); }
+
+    /* Typography */
+    h2 {
+        font-size: 2.5rem;
+        color: var(--aicc-primary);
+        text-align: center;
+        margin-bottom: 40px;
+        position: relative;
+    }
+
+    h2::after {
+        content: '';
+        width: 80px;
+        height: 4px;
+        background: var(--aicc-primary);
+        position: absolute;
+        bottom: -10px;
+        left: 50%;
+        transform: translateX(-50%);
+    }
+
+    h3 {
+        font-size: 1.8rem;
+        color: var(--aicc-primary-dark);
+        display: flex;
+        align-items: center;
+        gap: 10px;
+    }
+
+    .aicc_text_block {
+        max-width: 1280px;
+        margin: 0 auto;
+        padding: 0 20px;
+        font-size: 1.1rem;
+        color: var(--aicc-text-light);
+        text-align: justify;
+    }
+
+    /* ICO Application */
+    .aicc_ico {
+        font-size: 2rem;
+        color: var(--aicc-primary);
+        margin-bottom: 15px;
+    }
+
+    /* Buttons */
+    .aicc_btn_container {
+        text-align: center;
+        margin-top: 50px;
+    }
+
+    .aicc_btn {
+        background: var(--aicc-gradient);
+        color: #fff;
+        padding: 15px 40px;
+        border-radius: 50px;
+        text-decoration: none;
+        font-weight: 700;
+        font-size: 1.2rem;
+        transition: 0.3s;
+        display: inline-block;
+        box-shadow: 0 5px 15px rgba(230,0,18,0.3);
+    }
+
+    .aicc_btn:hover {
+        transform: scale(1.05);
+        box-shadow: 0 8px 25px rgba(230,0,18,0.5);
+        color: #fff;
+    }
+
+    /* Tech Stats */
+    .aicc_stats {
+        display: flex;
+        justify-content: space-around;
+        flex-wrap: wrap;
+        margin: 40px 0;
+        background: #fff;
+        padding: 40px;
+        border-radius: 15px;
+        box-shadow: var(--aicc-shadow);
+    }
+
+    .aicc_stat_item {
+        text-align: center;
+        padding: 20px;
+    }
+
+    .aicc_stat_num {
+        font-size: 2.5rem;
+        font-weight: 800;
+        color: var(--aicc-primary);
+        display: block;
+    }
+
+    .aicc_stat_label {
+        font-size: 1rem;
+        color: var(--aicc-text-light);
+        text-transform: uppercase;
+    }
+
+    /* Responsive adjustments */
+    @media (max-width: 1024px) {
+        .aicc_product_grid_top, .aicc_product_grid_bottom {
+            grid-template-columns: repeat(2, 1fr);
+        }
+    }
+
+    @media (max-width: 768px) {
+        .aicc_banner h1 { font-size: 2rem; }
+        .aicc_product_grid_top, .aicc_product_grid_bottom {
+            grid-template-columns: 1fr;
+        }
+        .aicc_card:last-child {
+            grid-column: span 1;
+        }
+    }
+
+    /* Special rule for the last item to fill space if odd */
+    @media (min-width: 769px) {
+        /* Bottom grid has 8 items, perfectly fits 4x2 */
+        /* If it had 7, we'd use grid-column: span X */
+    }

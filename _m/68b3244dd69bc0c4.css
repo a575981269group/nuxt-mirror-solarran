@@ -1,0 +1,251 @@
+
+    :root {
+        --aicc-primary: #d32f2f;
+        --aicc-secondary: #b71c1c;
+        --aicc-accent: #ff5252;
+        --aicc-bg-light: #ffffff;
+        --aicc-bg-grey: #f4f4f4;
+        --aicc-text-dark: #212121;
+        --aicc-text-light: #757575;
+        --aicc-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    }
+
+    .aicc_body_wrap {
+        font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+        line-height: 1.6;
+        color: var(--aicc-text-dark);
+        margin: 0;
+        padding: 0;
+        background-color: var(--aicc-bg-light);
+    }
+
+    /* Banner Area */
+    .aicc_banner {
+        width: 100%;
+        height: 400px;
+        background: linear-gradient(-45deg, #d32f2f, #9a031e, #ff5252, #d32f2f);
+        background-size: 400% 400%;
+        animation: aicc_gradientBG 15s ease infinite;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+        color: #fff;
+        padding: 0 20px;
+    }
+
+    @keyframes aicc_gradientBG {
+        0% { background-position: 0% 50%; }
+        50% { background-position: 100% 50%; }
+        100% { background-position: 0% 50%; }
+    }
+
+    .aicc_banner h1 {
+        font-size: 3rem;
+        margin: 0 0 15px;
+        font-weight: 800;
+        text-transform: uppercase;
+        letter-spacing: 2px;
+        text-shadow: 2px 2px 10px rgba(0,0,0,0.3);
+    }
+
+    .aicc_banner p {
+        font-size: 1.25rem;
+        max-width: 800px;
+        opacity: 0.9;
+    }
+
+    /* Layout Containers */
+    .aicc_full_module {
+        width: 100%;
+        padding: 80px 0;
+    }
+
+    .aicc_bg_grey { background-color: var(--aicc-bg-grey); }
+    .aicc_bg_white { background-color: var(--aicc-bg-light); }
+
+    .aicc_container {
+        max-width: 1280px;
+        margin: 0 auto;
+        padding: 0 20px;
+        box-sizing: border-box;
+    }
+
+    /* Product Grid Styling */
+    .aicc_product_grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+        gap: 25px;
+        margin-top: 40px;
+    }
+
+    .aicc_product_card {
+        background: #fff;
+        border-radius: 12px;
+        overflow: hidden;
+        box-shadow: var(--aicc-shadow);
+        transition: all 0.3s ease;
+        border: 1px solid #eee;
+        display: flex;
+        flex-direction: column;
+        height: 100%;
+    }
+
+    .aicc_product_card:hover {
+        transform: translateY(-10px);
+        border-color: var(--aicc-accent);
+    }
+
+    .aicc_product_card img {
+        width: 100%;
+        height: auto;
+        display: block;
+        transition: transform 0.5s ease;
+    }
+
+    .aicc_product_card:hover img {
+        transform: scale(1.05);
+    }
+
+    .aicc_product_card p {
+        padding: 15px;
+        margin: 0;
+        text-align: center;
+    }
+
+    .aicc_product_card a {
+        text-decoration: none;
+        color: var(--aicc-text-dark);
+        font-weight: 600;
+        font-size: 1.1rem;
+        transition: color 0.3s;
+    }
+
+    .aicc_product_card a:hover {
+        color: var(--aicc-primary);
+    }
+
+    /* Text Modules & SEO Content */
+    .aicc_heading_block {
+        text-align: center;
+        margin-bottom: 50px;
+    }
+
+    .aicc_heading_block h2 {
+        font-size: 2.5rem;
+        color: var(--aicc-primary);
+        position: relative;
+        padding-bottom: 15px;
+        display: inline-block;
+    }
+
+    .aicc_heading_block h2::after {
+        content: '';
+        width: 60px;
+        height: 4px;
+        background: var(--aicc-accent);
+        position: absolute;
+        bottom: 0;
+        left: 50%;
+        transform: translateX(-50%);
+    }
+
+    .aicc_content_text {
+        font-size: 1.1rem;
+        color: var(--aicc-text-light);
+        line-height: 1.8;
+    }
+
+    .aicc_feature_icon {
+        font-size: 40px;
+        margin-bottom: 20px;
+        color: var(--aicc-primary);
+    }
+
+    /* AI/Tech Modules */
+    .aicc_tech_row {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 30px;
+        margin: 40px 0;
+    }
+
+    .aicc_tech_card {
+        flex: 1;
+        min-width: 300px;
+        padding: 40px;
+        background: #fff;
+        border-radius: 20px;
+        border-left: 5px solid var(--aicc-primary);
+        box-shadow: var(--aicc-shadow);
+    }
+
+    .aicc_tech_card h3 {
+        color: var(--aicc-primary);
+        margin-top: 0;
+    }
+
+    /* Counter Section */
+    .aicc_stat_wrap {
+        display: flex;
+        justify-content: space-around;
+        flex-wrap: wrap;
+        background: linear-gradient(135deg, #212121 0%, #d32f2f 100%);
+        padding: 60px 20px;
+        color: #fff;
+        border-radius: 15px;
+        margin: 40px 0;
+    }
+
+    .aicc_stat_item {
+        text-align: center;
+        padding: 20px;
+    }
+
+    .aicc_stat_num {
+        font-size: 3rem;
+        font-weight: 800;
+        display: block;
+    }
+
+    /* Button */
+    .aicc_btn_wrap {
+        text-align: center;
+        margin-top: 50px;
+    }
+
+    .aicc_btn {
+        background: var(--aicc-primary);
+        color: #fff;
+        padding: 18px 45px;
+        font-size: 1.2rem;
+        font-weight: bold;
+        text-decoration: none;
+        border-radius: 50px;
+        transition: 0.3s;
+        box-shadow: 0 4px 15px rgba(211, 47, 47, 0.4);
+        display: inline-block;
+    }
+
+    .aicc_btn:hover {
+        background: #fff;
+        color: var(--aicc-primary);
+        transform: scale(1.05);
+    }
+
+    /* Responsive adjustments */
+    @media (max-width: 768px) {
+        .aicc_banner h1 { font-size: 2rem; }
+        .aicc_container { padding: 0 15px; }
+        .aicc_product_grid { grid-template-columns: 1fr 1fr; }
+    }
+    @media (max-width: 480px) {
+        .aicc_product_grid { grid-template-columns: 1fr; }
+    }
+
+    /* Grid Orphan Prevention - Last item spans if needed */
+    .aicc_product_grid > :last-child:nth-child(odd) {
+       /* Custom logic handled by grid-template-columns auto-fit, 
+          but for exact control on odd orphans: */
+    }

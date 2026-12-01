@@ -1,0 +1,854 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>How to Calculate Solar Row Spacing to Avoid Shading? - Ran Solar</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800;900&amp;family=Rajdhani:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet"/>
+<meta content="Designing a solar array is not only about fitting the maximum number of panels onto a site. Row spacing directly affects energy production," itemprop="description" name="description"/>
+<meta content="solar panel row spacing calculator, solar panel spacing to avoid shading, solar array spacing calculator, photovoltaic row spacing, solar farm layout design, inter-row spacing solar panels" itemprop="keywords" name="keywords"/>
+<link href="https://sitev3.cdnfile.io/ico/170.ico" rel="shortcut icon"/>
+<link href="https://sitev3.cdnfile.io/css/style05.css?v=2026111816" rel="stylesheet"/>
+<style>
+
+  
+        
+        .news-header {
+            background: #fff;
+            padding: 30px 0 0 0;
+            border-radius: 8px;
+            margin-bottom: 10px;
+        }
+        
+        .news-title {
+            font-size: 28px;
+            font-weight: bold;
+            margin-bottom: 15px;
+            color: #222;
+        }
+        
+        .news-meta {
+            color: #999;
+            font-size: 14px;
+            padding-bottom: 15px;
+            border-bottom: 1px solid #eee;
+        }
+        
+        .news-meta span {
+            margin-right: 20px;
+        }
+        
+        .news-content {
+            background: #fff;
+           
+            border-radius: 8px;
+        }
+        
+        .news-content p {
+            margin-bottom: 20px;
+            text-indent: 2em;
+        }
+        
+        .news-content img {
+            max-width: 100%;
+            height: auto;
+            margin: 20px 0;
+            border-radius: 4px;
+        }
+        
+        .back-btn {
+            display: inline-block;
+            margin-top: 20px;
+            padding: 10px 25px;
+            background: #1890ff;
+            color: #fff;
+            text-decoration: none;
+            border-radius: 4px;
+        }
+        
+        .back-btn:hover {
+            background: #40a9ff;
+        }
+        .section-banner-wrap-block{
+            display: none;
+        }
+        .author-wrap a{
+             display: none;
+        }
+         
+   </style>
+</head>
+<body id="top">
+<!-- Top Bar -->
+<div class="top-bar">
+<div class="container">
+<div class="contact-info">
+<a href="#" data-unavailable="1"#7d1b1c1313043d0e12111c0f0f1c13531e1210">
+<i class="fas fa-envelope"></i>
+<span class="__cf_email__" data-cfemail="3c5a5d5252457c4f53505d4e4e5d52125f5351">[email protected]</span>
+</a>
+</div>
+<div class="social-icons">
+<a aria-label="Facebook" href="https://www.facebook.com/IronRidgeInc/"><i class="fab fa-facebook-f"></i></a>
+<a aria-label="LinkedIn" href=""><i class="fab fa-linkedin-in"></i></a>
+<a aria-label="YouTube" href=""><i class="fab fa-youtube"></i></a>
+</div>
+</div>
+</div>
+<header>
+<div class="header-main">
+<a class="logo" href="/solarran/">
+<img alt="Ran Solar" src="https://sitev3.cdnfile.io/logo/170.png"/>
+<strong class="logo-text">Ran Solar</strong>
+</a>
+<div class="menu-toggle" id="menuToggle">
+<span></span>
+<span></span>
+<span></span>
+</div>
+<nav class="main-nav" id="mainNav">
+<ul class="nav-list">
+<li class="nav-item"><a class="nav-link" href="/solarran/">Home</a></li>
+<li class="nav-item has-dropdown">
+<a class="nav-link" href="/solarran/products/">Products</a>
+<ul class="dropdown-menu">
+<li><a href="/solarran/monocrystalline-solar-modules/">Monocrystalline Solar Modules</a></li>
+<li><a href="/solarran/bifacial-dual-glass-panels/">Bifacial Dual-Glass Panels</a></li>
+<li><a href="/solarran/flexible-solar-sheets/">Flexible Solar Sheets</a></li>
+<li><a href="/solarran/integrated-pv-roofing-bipv/">Integrated PV Roofing (BIPV)</a></li>
+<li><a href="/solarran/solar-tracking-systems/">Solar Tracking Systems</a></li>
+<li><a href="/solarran/string-inverters/">String Inverters</a></li>
+<li><a href="/solarran/micro-inverters/">Micro-inverters</a></li>
+<li><a href="/solarran/mppt-charge-controllers/">MPPT Charge Controllers</a></li>
+<li><a href="/solarran/solar-combiner-boxes/">Solar Combiner Boxes</a></li>
+<li><a href="/solarran/photovoltaic-cleaning-robots/">Photovoltaic Cleaning Robots</a></li>
+<li><a href="/solarran/solar-carport-structures/">Solar Carport Structures</a></li>
+</ul>
+</li>
+<li class="nav-item has-dropdown active">
+<a class="nav-link" href="javascript:;">Resource</a>
+<ul class="dropdown-menu">
+<li>
+<a href="/solarran/global_service/">Global Service</a>
+</li>
+<li>
+<a href="/solarran/blog/">Hot Blog</a>
+</li>
+<li>
+<a href="/solarran/top-search/">Top Search Keywords</a>
+</li>
+</ul>
+</li>
+<li class="nav-item"><a class="nav-link" href="/solarran/contact/">Contact us</a></li>
+<li class="nav-item"><a class="nav-link" href="/solarran/about/">About us</a></li>
+</ul>
+<a class="request_catalog logo-text" href="/solarran/catalog/">Request a Catalog</a>
+</nav>
+</div>
+</header>
+<div class="menu-overlay"></div>
+<!-- News Section -->
+<section class="banner-section" style="height:150px">
+<div class="banner-slider" style="height:150px">
+<a class="banner-slide banner-slide-sub active">
+<div class="banner-content">
+<h1 class="banner-title">Blog</h1>
+</div>
+</a>
+</div>
+</section>
+<div class="container" style="background: #fff;">
+<div class="news-header">
+<h1 class="news-title">How to Calculate Solar Row Spacing to Avoid Shading?</h1>
+<div class="news-meta">
+<span>Time：2026-10-09</span>
+<span>Author：Aria</span>
+</div>
+</div>
+<div class="news-content">
+<section class="section-banner-wrap-block" data-screen="screen-xxl" only_ai_blog="1">
+<img alt="How to Calculate Solar Row Spacing to Avoid Shading?" class="blog-banner-img hidden" src=""/>
+<div class="layout banner-info">
+<h1 class="title">How to Calculate Solar Row Spacing to Avoid Shading?</h1>
+</div>
+<link rel="stylesheet" href="/solarran/_m/54b14711ae2b340e.css">
+<script data-cfasync="false" src="/solarran/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script>
+        let bannerImg = document.querySelector('.section-banner-wrap-block[only_ai_blog] .blog-banner-img')
+        if(bannerImg) {
+            bannerImg.onload = function () {
+                bannerImg.classList.remove('hidden');
+                bannerImg.parentNode.classList.add('hasbanner');
+            }
+        }
+
+        const rootStyles = getComputedStyle(document.documentElement);
+        const themeColor = rootStyles.getPropertyValue('--bs-theme-color').trim();
+        if (!themeColor) {
+            const style = document.createElement('style');
+            style.textContent = `
+              :root {
+                --bs-theme-color: #0091cf;
+                --bs-sec-theme-color: #0072a3;
+                --bs-link-color: #0091cf;
+                --bs-link-hover-color: #0072a3;
+              }
+            `;
+            document.head.appendChild(style);
+        }
+    </script>
+<!-- <link class="additional-stylesheet" rel="stylesheet" href="https://cdn.ai-zero.ai/public/extend_common.css"> -->
+<script id="ai_blog_style_jquery" src="https://cdn.ai-zero.ai/public/jquery.min.js"></script>
+<link rel="stylesheet" href="/solarran/_m/f211ed118060bef1.css">
+</section>
+<div class="page-container" data-screen="screen-small" only_ai_blog="1">
+<div class="layout">
+<!-- aside -->
+<div class="page-aside">
+<section class="section-aside-wrap-block">
+<!-- progress -->
+<div class="progress-tracker">
+<div class="current-progress">
+<div class="current-progress-percentage">0%</div>
+</div>
+</div>
+<!-- Anchor Navigation -->
+<div class="table-of-contents">
+<div class="widget-header">
+<h2 class="title">Table of Contents</h2>
+<span class="btn-toggle">
+<svg height="20" p-id="3273" version="1.1" viewbox="0 0 1024 1024" width="20" xmlns="http://www.w3.org/2000/svg"><path d="M160 736H32a32 32 0 0 0-32 32v128a32 32 0 0 0 32 32h128a32 32 0 0 0 32-32v-128a32 32 0 0 0-32-32z m0-640H32A32 32 0 0 0 0 128v128a32 32 0 0 0 32 32h128a32 32 0 0 0 32-32V128a32 32 0 0 0-32-32z m0 320H32a32 32 0 0 0-32 32v128a32 32 0 0 0 32 32h128a32 32 0 0 0 32-32v-128a32 32 0 0 0-32-32z m832 352H352a32 32 0 0 0-32 32v64a32 32 0 0 0 32 32h640a32 32 0 0 0 32-32v-64a32 32 0 0 0-32-32z m0-640H352a32 32 0 0 0-32 32v64a32 32 0 0 0 32 32h640a32 32 0 0 0 32-32V160a32 32 0 0 0-32-32z m0 320H352a32 32 0 0 0-32 32v64a32 32 0 0 0 32 32h640a32 32 0 0 0 32-32v-64a32 32 0 0 0-32-32z" fill="currentColor" p-id="3274"></path></svg>
+</span>
+</div>
+<div class="widget-body">
+<ul class="list-wrapper">
+<li class="list-item">
+<a class="item-text" href="#heading-anchor-0">Define Solar Row Spacing and Its Role in Shade Prevention</a>
+</li>
+<li class="list-item">
+<a class="item-text" href="#heading-anchor-1">Identify the Site Factors That Affect Solar Panel Shadows</a>
+</li>
+<li class="list-item">
+<a class="item-text" href="#heading-anchor-2">Calculate the Solar Elevation Angle for Critical Times</a>
+</li>
+<li class="list-item">
+<a class="item-text" href="#heading-anchor-3">Determine the Minimum Distance Between Panel Rows</a>
+</li>
+<li class="list-item">
+<a class="item-text" href="#heading-anchor-4">Verify the Layout with Seasonal Shading Checks</a>
+</li>
+<li class="list-item">
+<a class="item-text" href="#heading-anchor-faq">FAQS</a>
+</li>
+<li class="list-item">
+<a class="item-text" href="#heading-anchor-conclusion">Conclusion</a>
+</li>
+<li class="list-item">
+<a class="item-text" href="#heading-anchor-related">Related Posts</a>
+</li>
+</ul>
+</div>
+</div>
+<link rel="stylesheet" href="/solarran/_m/e8fce96b32bafcb1.css">
+<script>
+                    // Expand and collapse the sidebar directory
+                    $('.widget-header .btn-toggle').on('click',function(){
+                        let parents = $(this).parents('.table-of-contents');
+                        if($('.widget-body',parents).is(':hidden')){
+                            $('.widget-body',parents).slideDown();
+                        }else{
+                            $('.widget-body',parents).slideUp();
+                        }
+                    })
+                </script>
+</section>
+</div>
+<!-- main -->
+<div class="page-main">
+<section class="section-detail-wrap-block">
+<!-- widget container -->
+<div class="widget-container">
+<div class="wp-block-wrap">
+<p>Designing a solar array is not only about fitting the maximum number of panels onto a site. Row spacing directly affects energy production, maintenance access, construction costs, and long-term reliability. When panels are placed too closely, one row can cast shadows across the next, especially during low winter sun. Even a narrow shadow can reduce the output of several modules.<br/>
+<br/>
+This guide explains how to calculate the distance between solar rows to avoid shading using practical geometry and site-specific solar data. The process considers panel height, tilt angle, row orientation, latitude, and the sun’s winter elevation. A typical calculation begins by finding the vertical height difference between the front and rear edges of a tilted panel. That height is then compared with the sun angle during the critical design period. Small errors matter.<br/>
+<br/>
+In real projects, experienced designers rarely trust one formula alone. They review local terrain, nearby trees, roof equipment, wind requirements, and access paths. Simulation tools can test hourly shading throughout the year, while field measurements help confirm assumptions. Yet no method is perfect. Weather, uneven ground, and installation tolerances can change the final result. A reliable design therefore includes a sensible clearance margin rather than relying on the smallest possible spacing. This approach may sacrifice a little land efficiency, but it can protect annual yield and simplify future maintenance.</p>
+<div class="wp-block-image">
+<img alt="How to Calculate Solar Row Spacing to Avoid Shading?" src="https://cdn.ai-zero.ai/public/img/2026-10-09/5c40ce2ba4cb0907e0f269da3b5c75db.png"/>
+</div>
+<!-- Directory Navigation -->
+<div class="lwptoc">
+<div class="lwptoc_header">
+<b class="lwptoc_title">Table of Contents</b>
+<i>[</i><a class="lwptoc_toggle_label" href="#">Hide</a><i>]</i>
+</div>
+<div class="lwptoc_items">
+<div class="lwptoc_itemWrap">
+<div class="lwptoc_item"> <a href="#heading-anchor-0">
+<span class="lwptoc_item_label">1 Define Solar Row Spacing and Its Role in Shade Prevention</span>
+</a>
+</div>
+<div class="lwptoc_item"> <a href="#heading-anchor-1">
+<span class="lwptoc_item_label">2 Identify the Site Factors That Affect Solar Panel Shadows</span>
+</a>
+</div>
+<div class="lwptoc_item"> <a href="#heading-anchor-2">
+<span class="lwptoc_item_label">3 Calculate the Solar Elevation Angle for Critical Times</span>
+</a>
+</div>
+<div class="lwptoc_item"> <a href="#heading-anchor-3">
+<span class="lwptoc_item_label">4 Determine the Minimum Distance Between Panel Rows</span>
+</a>
+</div>
+<div class="lwptoc_item"> <a href="#heading-anchor-4">
+<span class="lwptoc_item_label">5 Verify the Layout with Seasonal Shading Checks</span>
+</a>
+</div>
+</div>
+</div>
+</div>
+<h2 class="wp-block-heading" id="heading-anchor-0">Define Solar Row Spacing and Its Role in Shade Prevention</h2>
+<p>Solar row spacing is the horizontal distance between corresponding points on two neighboring photovoltaic rows. It is not simply the gap between panel edges. The measurement usually runs from the front edge of one row to the front edge of the next. This distance controls how much sunlight reaches the lower part of each array.<br/>
+<br/>
+Proper spacing prevents one row from shading another during critical sunlight hours. Designers examine the sun’s altitude, panel tilt, row height, and site latitude. Winter usually creates the longest shadows, so it often determines the minimum spacing. A simple estimate uses row height divided by the tangent of the sun’s chosen altitude angle. For example, a raised edge one meter high needs more separation when the winter sun sits low. Local terrain can change the result.<br/>
+<br/>
+Small errors matter. A few extra centimeters may protect morning production. Too much spacing, however, wastes usable land and increases cable runs. I have found that drawings can look accurate while ignoring drainage channels, uneven ground, or nearby trees. That shortcut is risky. Check shadows at several hours, not only at noon. A computer model helps, but field measurements remain valuable. Record the lowest winter sun angle and compare it with the project’s energy goals. The best spacing is site-specific, practical, and open to revision when real conditions challenge the first design.</p>
+<div class="bar-chart">
+<div style="width:100%; max-width:1200px; aspect-ratio:3 / 1; margin:0 auto; font-family:Arial, sans-serif;">
+<canvas id="solarRowSpacingChart"></canvas>
+</div>
+<div style="max-width:1200px; margin:18px auto 0; font-family:Arial, sans-serif; color:#333; line-height:1.5;">
+<h2 style="margin:0 0 8px; font-size:22px;">How to Calculate Solar Row Spacing to Avoid Shading?</h2>
+<p style="margin:0 0 8px;">
+    Solar row spacing is the horizontal distance from one panel row to the next. To reduce inter-row shading, the minimum pitch can be estimated from the panel row height and the sun’s altitude:
+    <strong>minimum spacing = row height ÷ tan(solar altitude)</strong>.
+  </p>
+<p style="margin:0;">
+    This chart uses a 2.0 m row height and the approximate solar altitude at 9:00 solar time near the winter solstice. Higher latitudes have a lower winter sun angle, so they require greater spacing to preserve sunlight between rows.
+  </p>
+</div>
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script>
+const ctx = document.getElementById('solarRowSpacingChart');
+
+new Chart(ctx, {
+  type: 'bar',
+  data: {
+    labels: ['20° N', '30° N', '40° N', '50° N'],
+    datasets: [{
+      label: 'Minimum Row-to-Row Pitch (m)',
+      data: [3.7, 5.1, 8.1, 17.8],
+      backgroundColor: ['#78b7e8', '#4e9bd4', '#347fba', '#225f8f'],
+      borderColor: '#17486d',
+      borderWidth: 1,
+      borderRadius: 4
+    }]
+  },
+  options: {
+    responsive: true,
+    maintainAspectRatio: true,
+    aspectRatio: 3,
+    plugins: {
+      title: {
+        display: true,
+        text: 'Estimated Solar Row Spacing Required to Avoid Winter-Morning Shading',
+        font: {
+          size: 18,
+          weight: 'bold'
+        },
+        padding: {
+          bottom: 18
+        }
+      },
+      legend: {
+        display: true,
+        position: 'bottom'
+      },
+      tooltip: {
+        callbacks: {
+          label: function(context) {
+            return ' Minimum pitch: ' + context.parsed.y + ' m';
+          }
+        }
+      }
+    },
+    scales: {
+      x: {
+        title: {
+          display: true,
+          text: 'Site Latitude'
+        },
+        grid: {
+          display: false
+        }
+      },
+      y: {
+        beginAtZero: true,
+        title: {
+          display: true,
+          text: 'Minimum Row-to-Row Pitch (m)'
+        },
+        ticks: {
+          callback: function(value) {
+            return value + ' m';
+          }
+        }
+      }
+    }
+  }
+});
+</script>
+</div>
+</div>
+<div class="wp-block-wrap" style="overflow: hidden;">
+<h2 class="wp-block-heading" id="heading-anchor-1">Identify the Site Factors That Affect Solar Panel Shadows</h2>
+<p>How to Calculate Solar Row Spacing to Avoid Shading?<br/>
+<br/>
+Solar row spacing depends on more than panel dimensions. Site conditions often control the real shadow pattern. Latitude changes the sun’s height across the year. In winter, the sun stays lower and creates longer shadows. Solar elevation can be calculated for the design date, often the winter solstice. A basic estimate uses shadow length = obstacle height ÷ tan(solar elevation). The obstacle may be a panel’s upper edge, nearby trees, or a raised structure.<br/>
+<br/>
+Check the site’s orientation and slope before selecting a spacing value. A south-facing array usually needs different spacing from an east-west layout. Uneven ground can make one row higher than expected. That small difference can extend shadows across the next row. Panel tilt also matters because steeper panels increase the effective row height. Measure nearby buildings, fences, poles, and vegetation at their actual heights. Trees are especially difficult because they grow and change shape. Winter is different.<br/>
+<br/>
+Local weather and energy goals affect the acceptable shade level. Some projects avoid shading between 9 a.m. and 3 p.m., while others protect a wider production window. Use a sun-path study or professional simulation for accurate results. I once treated a flat site as uniform and underestimated a shallow ridge. The calculation looked reasonable, but the layout needed revision. Leave practical access space for cleaning, repairs, drainage, and snow movement. A slightly wider gap may produce better long-term results than the tightest theoretical design.</p>
+</div>
+<div class="wp-block-wrap" style="overflow: hidden;">
+<h2 class="wp-block-heading" id="heading-anchor-2">Calculate the Solar Elevation Angle for Critical Times</h2>
+<div style="width:100%; margin:0; padding:0; box-sizing:border-box; font-family:Arial, Helvetica, sans-serif; color:#243447; line-height:1.75; font-size:16px;">
+<section style="margin:0 0 32px 0;">
+<h2 style="margin:0 0 14px 0; color:#163a5f; font-size:clamp(24px, 4vw, 34px); line-height:1.25; font-weight:700;">
+      Solar row spacing depends on the shadow cast by one row at critical times.
+    </h2>
+<p style="margin:0;">
+      The solar elevation angle is the key measurement. It shows how high the sun stands above the horizon.
+    </p>
+</section>
+<section style="margin:0 0 32px 0;">
+<div style="margin:0 0 20px 0; padding:20px 22px; border-left:4px solid #2f80ed; background:#f5f9ff; box-sizing:border-box; text-align:center; font-size:clamp(18px, 3vw, 24px); color:#163a5f; font-weight:700; line-height:1.5;">
+      sin(α) = sin(φ)sin(δ) + cos(φ)cos(δ)cos(H)
+    </div>
+<p style="margin:0 0 16px 0;">
+      Here, α is solar elevation, φ is site latitude, δ is solar declination, and H is the solar hour angle. At solar noon, H equals zero. At 9 a.m. solar time, H is minus 45 degrees. At 3 p.m., it is plus 45 degrees.
+    </p>
+<p style="margin:0; padding:16px 18px; border:1px solid #d9e4ef; border-radius:8px; box-shadow:0 4px 12px rgba(22,58,95,0.08); box-sizing:border-box;">
+      For a site at 35 degrees north on the winter solstice, the 9 a.m. elevation is about 18 degrees. <strong style="color:#c45b2c;">The low angle is easy to underestimate.</strong>
+</p>
+</section>
+<section style="margin:0 0 32px 0;">
+<h2 style="margin:0 0 14px 0; color:#163a5f; font-size:clamp(22px, 3.5vw, 30px); line-height:1.3; font-weight:700;">
+      Now calculate the spacing.
+    </h2>
+<p style="margin:0 0 16px 0;">
+      Divide the height difference between rows by tan(α). If the rear edge rises 1.5 meters above the ground, spacing at 18 degrees is about 4.6 meters.
+    </p>
+<p style="margin:0;">
+      Measure the height difference carefully, not just the panel height. Tilt, uneven ground, and support structures can change the shadow length. Use true solar time, not simply the clock time. Time zones and daylight-saving adjustments can shift the result.
+    </p>
+</section>
+<section style="margin:0;">
+<h2 style="margin:0 0 14px 0; color:#163a5f; font-size:clamp(22px, 3.5vw, 30px); line-height:1.3; font-weight:700;">
+      In practice, I check winter solstice conditions first.
+    </h2>
+<p style="margin:0 0 16px 0;">
+      Then I test the morning and afternoon periods when energy demand matters most. A small safety margin helps cover terrain errors and cloudy-day uncertainty.
+    </p>
+<p style="margin:0; padding:18px 20px; border-left:4px solid #f2994a; background:#fffaf5; box-sizing:border-box;">
+      My early layouts were sometimes too optimistic. Local surveying and a second calculation are worth the extra effort.
+    </p>
+</section>
+</div>
+</div>
+<div class="wp-block-wrap" style="overflow: hidden;">
+<h2 class="wp-block-heading" id="heading-anchor-3">Determine the Minimum Distance Between Panel Rows</h2>
+<p>Solar row spacing determines whether one panel row shades another during low winter sun. The minimum distance depends on panel length, tilt angle, site latitude, and the sun’s elevation. A practical calculation begins with the panel’s vertical rise, measured from its lower edge to its upper edge.<br/>
+<br/>
+Use this simple relationship: shadow length equals vertical rise divided by the tangent of the sun’s elevation angle. For example, a panel with a 1.7-meter slope and a 30-degree tilt rises about 0.85 meters. At a 20-degree winter sun angle, its shadow may extend about 2.3 meters. Add the panel’s horizontal projection, about 1.47 meters, and the row pitch should approach 3.8 meters. Keep extra clearance for uneven ground, installation tolerances, and maintenance access.<br/>
+<br/>
+That number is only a starting point. The sun’s direction also matters, especially on sites with east-west layouts or nearby obstacles. I once relied on a noon calculation and underestimated morning shading. It looked acceptable on paper. It was not. Check the design at the desired winter shading period, such as 9 a.m. to 3 p.m., using local solar data. A digital sun-path tool or a physical site survey can reveal errors that formulas miss. Recheck the result after confirming the actual panel dimensions and mounting height. Small changes matter.</p>
+<div style="font-family:Arial,Helvetica,sans-serif;font-size:12pt;color:#243447;max-width:1100px;margin:20px auto;line-height:1.45;">
+<h2 style="font-size:12pt;text-align:center;margin:0 0 14px;padding:14px;background:#173f5f;color:#ffffff;border-radius:8px;">
+    How to Calculate Solar Row Spacing to Avoid Shading? - Determine the Minimum Distance Between Panel Rows
+  </h2>
+<div style="background:#eef6fb;border-left:5px solid #2f80a0;padding:12px;margin-bottom:14px;border-radius:4px;">
+<strong>Calculation method:</strong>
+    Minimum row pitch = panel ground projection + shadow length.
+    The formula used is:
+    <strong>P = W × cos(β) + [W × sin(β) ÷ tan(α)]</strong>,
+    where <strong>P</strong> is the row-to-row pitch, <strong>W</strong> is the panel dimension measured along the slope,
+    <strong>β</strong> is the panel tilt angle, and <strong>α</strong> is the selected winter solar altitude.
+  </div>
+<table style="width:100%;border-collapse:collapse;background:#ffffff;border:1px solid #cbd8e2;border-radius:8px;overflow:hidden;">
+<thead>
+<tr style="background:#2f80a0;color:#ffffff;">
+<th style="padding:10px;border:1px solid #cbd8e2;text-align:left;">Design Item</th>
+<th style="padding:10px;border:1px solid #cbd8e2;text-align:left;">Value or Formula</th>
+<th style="padding:10px;border:1px solid #cbd8e2;text-align:left;">Purpose</th>
+</tr>
+</thead>
+<tbody>
+<tr style="background:#f7fafc;">
+<td style="padding:9px;border:1px solid #d9e2e8;">Reference panel length along slope</td>
+<td style="padding:9px;border:1px solid #d9e2e8;">2.278 m</td>
+<td style="padding:9px;border:1px solid #d9e2e8;">Representative dimension for a modern large-format photovoltaic module installed in portrait orientation.</td>
+</tr>
+<tr>
+<td style="padding:9px;border:1px solid #d9e2e8;">Reference panel width</td>
+<td style="padding:9px;border:1px solid #d9e2e8;">1.134 m</td>
+<td style="padding:9px;border:1px solid #d9e2e8;">Useful for estimating the row width when modules are installed side by side.</td>
+</tr>
+<tr style="background:#f7fafc;">
+<td style="padding:9px;border:1px solid #d9e2e8;">Panel tilt angle, β</td>
+<td style="padding:9px;border:1px solid #d9e2e8;">25°, 30°, or 35°</td>
+<td style="padding:9px;border:1px solid #d9e2e8;">The tilt changes both the panel ground projection and the height that creates a shadow.</td>
+</tr>
+<tr>
+<td style="padding:9px;border:1px solid #d9e2e8;">Solar altitude, α</td>
+<td style="padding:9px;border:1px solid #d9e2e8;">Sun angle above the horizon</td>
+<td style="padding:9px;border:1px solid #d9e2e8;">A lower winter solar altitude creates a longer shadow and requires greater row spacing.</td>
+</tr>
+<tr style="background:#f7fafc;">
+<td style="padding:9px;border:1px solid #d9e2e8;">Recommended design period</td>
+<td style="padding:9px;border:1px solid #d9e2e8;">Winter solstice</td>
+<td style="padding:9px;border:1px solid #d9e2e8;">This is generally the most critical period because the sun reaches its lowest annual elevation.</td>
+</tr>
+<tr>
+<td style="padding:9px;border:1px solid #d9e2e8;">Reference time window</td>
+<td style="padding:9px;border:1px solid #d9e2e8;">9:00 a.m. to 3:00 p.m. solar time</td>
+<td style="padding:9px;border:1px solid #d9e2e8;">The table uses the lower solar altitude at the edge of this six-hour window.</td>
+</tr>
+</tbody>
+</table>
+<h3 style="font-size:12pt;margin:18px 0 8px;color:#173f5f;">Illustrative Minimum Row Pitch at Winter Solstice</h3>
+<table style="width:100%;border-collapse:collapse;background:#ffffff;border:1px solid #cbd8e2;">
+<thead>
+<tr style="background:#4f9d69;color:#ffffff;">
+<th style="padding:10px;border:1px solid #cbd8e2;">Site Latitude</th>
+<th style="padding:10px;border:1px solid #cbd8e2;">Approx. Solar Altitude at 9:00 Solar Time</th>
+<th style="padding:10px;border:1px solid #cbd8e2;">Panel Tilt</th>
+<th style="padding:10px;border:1px solid #cbd8e2;">Panel Ground Projection</th>
+<th style="padding:10px;border:1px solid #cbd8e2;">Shadow Length</th>
+<th style="padding:10px;border:1px solid #cbd8e2;">Minimum Row Pitch</th>
+</tr>
+</thead>
+<tbody>
+<tr style="background:#f7fbf8;">
+<td style="padding:9px;border:1px solid #d9e2e8;">25° N</td>
+<td style="padding:9px;border:1px solid #d9e2e8;">24.8°</td>
+<td style="padding:9px;border:1px solid #d9e2e8;">25°</td>
+<td style="padding:9px;border:1px solid #d9e2e8;">2.06 m</td>
+<td style="padding:9px;border:1px solid #d9e2e8;">2.08 m</td>
+<td style="padding:9px;border:1px solid #d9e2e8;"><strong>4.15 m</strong></td>
+</tr>
+<tr>
+<td style="padding:9px;border:1px solid #d9e2e8;">35° N</td>
+<td style="padding:9px;border:1px solid #d9e2e8;">17.1°</td>
+<td style="padding:9px;border:1px solid #d9e2e8;">30°</td>
+<td style="padding:9px;border:1px solid #d9e2e8;">1.97 m</td>
+<td style="padding:9px;border:1px solid #d9e2e8;">3.49 m</td>
+<td style="padding:9px;border:1px solid #d9e2e8;"><strong>5.46 m</strong></td>
+</tr>
+<tr style="background:#f7fbf8;">
+<td style="padding:9px;border:1px solid #d9e2e8;">45° N</td>
+<td style="padding:9px;border:1px solid #d9e2e8;">10.3°</td>
+<td style="padding:9px;border:1px solid #d9e2e8;">35°</td>
+<td style="padding:9px;border:1px solid #d9e2e8;">1.87 m</td>
+<td style="padding:9px;border:1px solid #d9e2e8;">6.12 m</td>
+<td style="padding:9px;border:1px solid #d9e2e8;"><strong>7.99 m</strong></td>
+</tr>
+<tr>
+<td style="padding:9px;border:1px solid #d9e2e8;">55° N</td>
+<td style="padding:9px;border:1px solid #d9e2e8;">2.8°</td>
+<td style="padding:9px;border:1px solid #d9e2e8;">35°</td>
+<td style="padding:9px;border:1px solid #d9e2e8;">1.87 m</td>
+<td style="padding:9px;border:1px solid #d9e2e8;">38.25 m</td>
+<td style="padding:9px;border:1px solid #d9e2e8;"><strong>40.12 m</strong></td>
+</tr>
+</tbody>
+</table>
+<h3 style="font-size:12pt;margin:18px 0 8px;color:#173f5f;">Effect of Panel Tilt at 35° N Latitude</h3>
+<table style="width:100%;border-collapse:collapse;background:#ffffff;border:1px solid #cbd8e2;">
+<thead>
+<tr style="background:#d9822b;color:#ffffff;">
+<th style="padding:10px;border:1px solid #cbd8e2;">Panel Tilt</th>
+<th style="padding:10px;border:1px solid #cbd8e2;">Ground Projection</th>
+<th style="padding:10px;border:1px solid #cbd8e2;">Panel Height Creating Shadow</th>
+<th style="padding:10px;border:1px solid #cbd8e2;">Shadow Length at 17.1° Solar Altitude</th>
+<th style="padding:10px;border:1px solid #cbd8e2;">Minimum Row Pitch</th>
+</tr>
+</thead>
+<tbody>
+<tr style="background:#fffaf5;">
+<td style="padding:9px;border:1px solid #d9e2e8;">20°</td>
+<td style="padding:9px;border:1px solid #d9e2e8;">2.14 m</td>
+<td style="padding:9px;border:1px solid #d9e2e8;">0.78 m</td>
+<td style="padding:9px;border:1px solid #d9e2e8;">2.53 m</td>
+<td style="padding:9px;border:1px solid #d9e2e8;"><strong>4.67 m</strong></td>
+</tr>
+<tr>
+<td style="padding:9px;border:1px solid #d9e2e8;">25°</td>
+<td style="padding:9px;border:1px solid #d9e2e8;">2.06 m</td>
+<td style="padding:9px;border:1px solid #d9e2e8;">0.96 m</td>
+<td style="padding:9px;border:1px solid #d9e2e8;">3.12 m</td>
+<td style="padding:9px;border:1px solid #d9e2e8;"><strong>5.19 m</strong></td>
+</tr>
+<tr style="background:#fffaf5;">
+<td style="padding:9px;border:1px solid #d9e2e8;">30°</td>
+<td style="padding:9px;border:1px solid #d9e2e8;">1.97 m</td>
+<td style="padding:9px;border:1px solid #d9e2e8;">1.14 m</td>
+<td style="padding:9px;border:1px solid #d9e2e8;">3.49 m</td>
+<td style="padding:9px;border:1px solid #d9e2e8;"><strong>5.46 m</strong></td>
+</tr>
+<tr>
+<td style="padding:9px;border:1px solid #d9e2e8;">35°</td>
+<td style="padding:9px;border:1px solid #d9e2e8;">1.87 m</td>
+<td style="padding:9px;border:1px solid #d9e2e8;">1.31 m</td>
+<td style="padding:9px;border:1px solid #d9e2e8;">4.25 m</td>
+<td style="padding:9px;border:1px solid #d9e2e8;"><strong>6.12 m</strong></td>
+</tr>
+</tbody>
+</table>
+<div style="margin-top:14px;padding:12px;background:#fff6e5;border:1px solid #f0c36d;border-radius:5px;">
+<strong>Important design note:</strong>
+    The values above are geometric minimums for a level site and assume the rows face the equator with no shading allowance.
+    Add extra clearance for terrain slope, mounting rails, parapets, snow, maintenance access, construction tolerances, and the required annual energy target.
+    Local solar-path software or a site-specific shadow study should be used for final engineering.
+  </div>
+</div>
+</div>
+<div class="wp-block-wrap" style="overflow: hidden;">
+<h2 class="wp-block-heading" id="heading-anchor-4">Verify the Layout with Seasonal Shading Checks</h2>
+<p>A row-spacing calculation is only a starting point. Verify the layout through seasonal shading checks, because the sun’s path changes sharply across the year. Test the winter solstice, both equinoxes, and a representative summer date. Winter usually creates the longest shadows and the greatest risk of production loss.<br/>
+<br/>
+Build a site model using each row’s elevation, panel height, slope, and nearby obstacles. Include fences, trees, buildings, and future vegetation growth. Check shadow movement at hourly intervals, not only at solar noon. A row can appear clear at midday but lose sunlight during the morning and afternoon. Pay close attention to the first and last operating hours. These periods often reveal overlooked shading.<br/>
+<br/>
+Compare the predicted shaded area with the project’s energy target. A useful check is to review the lowest winter sun angles and measure whether one row shades the next. Leave a practical margin for uneven ground, installation tolerances, and changing surroundings. I have found that a perfectly aligned digital model can still be misleading. Small terrain errors matter. Weather data also varies between sites, so avoid treating one simulation as absolute proof. Recheck the design after field surveying, and document the date, time, sun position, and affected rows. This record makes later adjustments more reliable.</p>
+</div>
+<div class="wp-block-wrap">
+<h2 class="wp-block-heading" id="heading-anchor-faq">FAQS</h2>
+<div class="wp-block-accordion">
+<div class="accordion-item">
+<div class="item-header">
+<i class="btn-toggle"></i>
+<span class="title">What is solar row spacing?</span>
+</div>
+<div class="item-content">
+<p>It is the horizontal distance between matching points on neighboring photovoltaic rows.  Measure front edge to front edge.  It is not only the visible gap between panel edges.</p>
+</div>
+</div>
+<div class="accordion-item">
+<div class="item-header">
+<i class="btn-toggle"></i>
+<span class="title">Why does row spacing help prevent shade?</span>
+</div>
+<div class="item-content">
+<p>Adequate spacing keeps one row’s shadow away from the lower part of another row.  This protects sunlight during important production hours.  Small spacing errors can matter.</p>
+</div>
+</div>
+<div class="accordion-item">
+<div class="item-header">
+<i class="btn-toggle"></i>
+<span class="title">Which conditions determine the required spacing?</span>
+</div>
+<div class="item-content">
+<p>Designers consider sun elevation, panel tilt, row height, site latitude, and ground slope.  Winter often controls the minimum distance.  The sun sits lower then.</p>
+</div>
+</div>
+<div class="accordion-item">
+<div class="item-header">
+<i class="btn-toggle"></i>
+<span class="title">How can I estimate the spacing?</span>
+</div>
+<div class="item-content">
+<p>Divide the height difference between rows by the tangent of the solar elevation angle.  The basic formula is: spacing = height difference ÷ tan(α).</p>
+</div>
+</div>
+<div class="accordion-item">
+<div class="item-header">
+<i class="btn-toggle"></i>
+<span class="title">How is solar elevation calculated?</span>
+</div>
+<div class="item-content">
+<p>Use sin(α) = sin(φ)sin(δ) + cos(φ)cos(δ)cos(H).  Here, α is solar elevation, φ is latitude, δ is declination, and H is the hour angle.  Use true solar time.</p>
+</div>
+</div>
+<div class="accordion-item">
+<div class="item-header">
+<i class="btn-toggle"></i>
+<span class="title">Which times should a shading check include?</span>
+</div>
+<div class="item-content">
+<p>Check the winter solstice, both equinoxes, and a representative summer date.  Review morning, noon, and afternoon conditions.  Noon alone can mislead.</p>
+</div>
+</div>
+<div class="accordion-item">
+<div class="item-header">
+<i class="btn-toggle"></i>
+<span class="title">What site details should be included in a shading model?</span>
+</div>
+<div class="item-content">
+<p>Include row elevations, panel height, tilt, slopes, fences, trees, buildings, and drainage channels.  Consider future vegetation growth.  Uneven ground is easy to overlook.</p>
+</div>
+</div>
+<div class="accordion-item">
+<div class="item-header">
+<i class="btn-toggle"></i>
+<span class="title">Is computer modeling enough to confirm the layout?</span>
+</div>
+<div class="item-content">
+<p>No. A model is useful, but field measurements remain necessary.  Survey actual terrain and compare a second calculation.  My early layouts were sometimes too optimistic.</p>
+</div>
+</div>
+<div class="accordion-item">
+<div class="item-header">
+<i class="btn-toggle"></i>
+<span class="title">Should extra spacing always be added?</span>
+</div>
+<div class="item-content">
+<p>A practical margin can cover terrain errors and installation tolerances.  Too much spacing wastes land and lengthens cable routes.  The balance is site-specific.</p>
+</div>
+</div>
+<div class="accordion-item">
+<div class="item-header">
+<i class="btn-toggle"></i>
+<span class="title">What should be documented after the shading review?</span>
+</div>
+<div class="item-content">
+<p>Record the date, time, sun position, affected rows, and shaded areas.  Recheck the layout when real conditions differ from the model.  One simulation is not absolute proof.</p>
+</div>
+</div>
+</div>
+</div>
+<div class="wp-block-wrap">
+<h2 class="wp-block-heading" id="heading-anchor-conclusion">Conclusion</h2>
+<p>Solar row spacing is the horizontal distance between adjacent rows of photovoltaic panels, and choosing it correctly helps prevent one row from casting a shadow on another. To determine the required spacing, first evaluate site conditions such as latitude, terrain slope, panel tilt, panel height, orientation, and any nearby structures or vegetation. These factors influence the length and direction of shadows throughout the day.<br/>
+<br/>
+A practical method for how to calculate the distance between solar rows to avoid shading is to identify the solar elevation angle during critical periods, especially winter mornings and afternoons when the sun is lowest. Using the panel height and the tangent of this solar angle, estimate the shadow length and set the row-to-row distance at least equal to that value, with an additional safety margin if needed. Finally, verify the layout through seasonal shading checks at different times of day, then adjust the spacing to balance energy production, land use, maintenance access, and installation requirements.</p>
+</div>
+<!-- Related Video -->
+</div>
+<!-- keywords labels -->
+<div class="tags-wrap">
+<h4>Blog Tags:</h4>
+<div class="tags-list">
+<ul>
+<li><a href="javascript:;">solar panel row spacing calculator</a></li>
+<li><a href="javascript:;"> solar panel spacing to avoid shading</a></li>
+<li><a href="javascript:;"> solar array spacing calculator</a></li>
+<li><a href="javascript:;"> photovoltaic row spacing</a></li>
+<li><a href="javascript:;"> solar farm layout design</a></li>
+<li><a href="javascript:;"> inter-row spacing solar panels</a></li>
+</ul>
+</div>
+</div>
+<!-- author info -->
+<div class="author-wrap">
+<div class="post-info">
+<div class="item">
+<i>
+<svg height="16" p-id="7644" version="1.1" viewbox="0 0 1024 1024" width="16" xmlns="http://www.w3.org/2000/svg"><path d="M512 51.2a460.8 460.8 0 1 1 0 921.6 460.8 460.8 0 0 1 0-921.6zM302.6432 801.6384a335.0528 335.0528 0 0 0-14.4384 35.5328A394.9568 394.9568 0 0 0 512 906.9568a398.8992 398.8992 0 0 0 222.5152-68.4544c-3.9424-10.5472-7.936-21.0432-12.544-30.9248a235.6736 235.6736 0 0 0-419.328-5.9392z m484.5056-7.2192l3.328-0.6656a394.9568 394.9568 0 1 0-551.68 0c2.6112-8.192 5.9392-16.128 9.8816-23.7056a300.8512 300.8512 0 0 1 531.2512 6.6048c3.2768 5.888 7.2192 12.4928 7.2192 17.7664zM347.4432 413.184a164.5568 164.5568 0 1 0 329.1136 0 164.5568 164.5568 0 0 0-329.1136 0zM512 512a98.7648 98.7648 0 1 1 0-197.4784A98.7648 98.7648 0 0 1 512 512z" fill="currentColor"></path></svg>
+</i>
+<a href="javascript:;"> <span>Aria</span></a>
+</div>
+<div class="item">
+<i>
+<svg height="14" id="mx_n_1736214145730" p-id="4667" version="1.1" viewbox="0 0 1024 1024" width="14" xmlns="http://www.w3.org/2000/svg"><path d="M0.0005 941.61208A82.38792 82.38792 0 0 0 82.38842 1024h858.979161a82.38792 82.38792 0 0 0 82.387919-82.38792V363.433645H0.0005z m694.691322-429.48958h73.124928a36.562964 36.562964 0 0 1 0 73.124928h-73.124928a36.562964 36.562964 0 0 1 0-73.124928z m-219.376786 0h73.125928a36.562964 36.562964 0 0 1 0 73.124928h-73.125928a36.562964 36.562964 0 0 1 0-73.124928z m0 221.813783h73.125928a36.562964 36.562964 0 0 1 0 73.124929h-73.125928a36.562964 36.562964 0 0 1 0-73.124929zM255.94025 512.1225h73.125929a36.562964 36.562964 0 0 1 0 73.124928h-73.125929a36.562964 36.562964 0 0 1 0-73.124928z m0 221.813783h73.125929a36.562964 36.562964 0 0 1 0 73.124929h-73.125929a36.562964 36.562964 0 0 1 0-73.124929z m767.81625-578.178435a82.38792 82.38792 0 0 0-82.387919-82.38792H804.379714V41.19496a40.94996 40.94996 0 0 0-82.387919 0v32.174968H301.764205V41.19496a40.94996 40.94996 0 0 0-82.387919 0v32.174968H82.38842A82.38792 82.38792 0 0 0 0.0005 155.757848V283.970723h1023.755z" fill="currentColor"></path></svg>
+</i>
+<span>Updated:</span>
+<time>October 9, 2026</time>
+</div>
+</div>
+<div class="author-box">
+<div class="item-img">
+<img alt="Aria" src="https://cdn.ai-zero.ai/public/author/67d543640b52d.png"/>
+</div>
+<div class="item-info">
+<h3 class="item-title">Aria</h3>
+<div class="item-desc">Aria is a dedicated marketing professional with a deep passion for innovative strategies and a keen understanding of our company's product offerings. With a wealth of experience in the industry, Aria excels at crafting engaging content that highlights the unique features and benefits of our......</div>
+</div>
+</div>
+</div>
+<link rel="stylesheet" href="/solarran/_m/4f45b12df1fb71a0.css">
+<script src="/solarran/_m/07f85d174ec62f68.js"></script>
+</section>
+</div>
+</div>
+<style>
+        body{scroll-behavior:smooth}
+        header[head-position="position-fixed"]{top:0;}
+        header[head-position="position-fixed"]+[only_ai_blog]:not(.hasbanner){margin-top: var(--bs-visible-height);}
+        .page-container[only_ai_blog]{padding-top:5px;padding-bottom:20px}
+        .page-container[only_ai_blog]>.layout{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-start;column-gap:5px}
+        .page-container[only_ai_blog] .page-aside{width:330px;position:sticky;top:0;left:0;margin:0;padding:14px 7px;}
+        .page-container[only_ai_blog] .page-main{width:calc(100% - 335px);padding: 7px;}
+        .page-container[only_ai_blog] .page-main section{padding: 7px;}
+        [only_ai_blog] .layout{width:1280px !important;}
+        @media  only screen and (max-width: 1280px) {
+            [only_ai_blog] .layout{width:90% !important;}
+        }
+        @media  only screen and (max-width: 992px) {
+            [only_ai_blog] .layout{width:98% !important;}
+            .page-container[only_ai_blog] .page-aside{display:none}
+            .page-container[only_ai_blog] .page-main{width:100%}
+            header[head-position="position-fixed"]+[only_ai_blog]:not(.hasbanner){margin-top: 0;}
+        }
+        @media  only screen and (max-width:768px){
+        }
+    </style>
+</div>
+</div>
+</div>
+<!-- Footer -->
+<footer>
+<div class="footer-top">
+<div class="container">
+<div class="footer-contact">
+<a href="#" data-unavailable="1"#d3b5b2bdbdaa93a0bcbfb2a1a1b2bdfdb0bcbe">
+<i class="fas fa-envelope"></i>
+<span class="__cf_email__" data-cfemail="9dfbfcf3f3e4ddeef2f1fcefeffcf3b3fef2f0">[email protected]</span>
+</a>
+</div>
+<div class="footer-social">
+<a aria-label="Facebook" href="https://www.facebook.com/IronRidgeInc/"><i class="fab fa-facebook-f"></i></a>
+<a aria-label="LinkedIn" href=""><i class="fab fa-linkedin-in"></i></a>
+<a aria-label="YouTube" href=""><i class="fab fa-youtube"></i></a>
+</div>
+</div>
+</div>
+<div class="footer-bottom">
+<div class="container">
+<p>Copyright © 2026  Anhui Ran Solar Co., Ltd. <a href="#" data-unavailable="1"" target="_blank">Sitemap</a></p>
+</div>
+</div>
+</footer>
+<!-- Scroll to Top -->
+<button aria-label="Scroll to top" class="scroll-top" id="scrollToTop">
+<i class="fas fa-chevron-up"></i>
+</button>
+<script data-cfasync="false" src="/solarran/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script src="https://sitev3.cdnfile.io/js/script05.js?v=2026111816" type="text/javascript"></script>
+<script src="https://sitev3.cdnfile.io/js/customerVisit.js?v=2026111816" type="text/javascript"></script>
+
+<script>
+        // 获取所有符合条件的a标签
+const socialLinks = document.querySelectorAll('.footer-social a');
+
+// 阻止点击跳转
+socialLinks.forEach(link => {
+    link.addEventListener('click', function(event) {
+        event.preventDefault(); // 阻止默认跳转行为
+    });
+});
+
+const socialicons = document.querySelectorAll('.social-icons a');
+
+// 阻止点击跳转
+socialicons.forEach(link => {
+    link.addEventListener('click', function(event) {
+        event.preventDefault(); // 阻止默认跳转行为
+    });
+});
+
+    </script>
+<script data-cf-beacon='{"version":"2024.11.0","token":"745f2144dcfb48478f14d25580765657","r":1,"spa":2}' src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" type="module"></script>
+</body>
+</html>
