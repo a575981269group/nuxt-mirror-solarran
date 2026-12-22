@@ -1,33 +1,32 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8">
-<title>Page not archived</title><meta name="robots" content="noindex">
-<style>html,body{margin:0;height:100%;background:#0b0d10;color:#e8ecf2;
-font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;
-display:flex;align-items:center;justify-content:center;text-align:center}
-.box{max-width:470px;padding:32px}h1{font-size:19px;font-weight:600;margin:0 0 10px}
-p{color:#8d97a6;font-size:14px;line-height:1.7;margin:0 0 22px}
-a{display:inline-block;color:#0b0d10;background:#5eead4;text-decoration:none;
-padding:10px 18px;border-radius:8px;font-size:14px;font-weight:600}</style></head>
-<body><div class="box"><h1>This page wasn't archived</h1>
-<p>Taking you to the closest available section of the site…</p>
-<a id="back" href="/solarran/">Back to home</a></div>
-<script>
-var P="/solarran/",path=location.pathname,cands=[];
-var m=path.match(/^\/solarran\/([a-z]{2})\//);
-if(m)cands.push(path.replace(/^\/solarran\/[a-z]{2}\//,"/solarran/"));
-var p=path;
-for(var i=0;i<8;i++){
-  var cut=p.replace(/\/[^\/]*\/?$/,"/");
-  if(cut===p)break;
-  p=cut;if(p.indexOf(P)===0)cands.push(p);
-}
-cands.push(P);
-var done=false;
-function tryNext(i){
-  if(done||i>=cands.length){done=true;return;}
-  fetch(cands[i],{method:"HEAD"}).then(function(r){
-    if(r.ok&&!done){done=true;location.replace(cands[i]);}else tryNext(i+1);
-  }).catch(function(){tryNext(i+1);});
-}
-tryNext(0);
-setTimeout(function(){if(!done)location.replace(P);},2500);
-</script><script id="mirror-lazy-fix">(function(){function fill(){try{var A=["data-src","data-original","data-lazy-src","lazy-src","data-echo","data-img"];document.querySelectorAll("img").forEach(function(i){if(!i.getAttribute("src")){for(var k=0;k<A.length;k++){var s=i.getAttribute(A[k]);if(s){i.src=s;break;}}}if(!i.getAttribute("srcset")){var ss=i.getAttribute("data-srcset")||i.getAttribute("data-lazy-srcset");if(ss)i.srcset=ss;}});document.querySelectorAll("img[lazy-src][src]:not([src=\"\"])").forEach(function(){});document.querySelectorAll("[lazy-src]:not(img)").forEach(function(e){var s=e.getAttribute("lazy-src");if(s&&!e.style.backgroundImage)e.style.backgroundImage='url("'+s+'")';});}catch(e){}}if(document.readyState!=="loading"){fill()}else{document.addEventListener("DOMContentLoaded",fill)}window.addEventListener("load",fill);window.addEventListener("scroll",function(){clearTimeout(window.__mlf);window.__mlf=setTimeout(fill,200)},{passive:true});setTimeout(fill,1200);setTimeout(fill,3000);})();</script></body></html>
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>404 - Page Not Found | Ran Solar</title>
+<meta name="robots" content="noindex">
+<link rel="canonical" href="http://206.119.177.72/solarran/404.html">
+<style>
+  html,body{margin:0;min-height:100%;background:#0b0d10;color:#e8ecf2;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;display:flex;align-items:center;justify-content:center;text-align:center}
+  .box{max-width:520px;padding:32px}
+  .code{font-size:56px;font-weight:800;letter-spacing:2px;color:#5eead4;margin:0 0 12px}
+  h1{font-size:22px;font-weight:600;margin:0 0 12px}
+  p{color:#8d97a6;font-size:15px;line-height:1.7;margin:0 0 24px}
+  .links{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
+  a{display:inline-block;color:#0b0d10;background:#5eead4;text-decoration:none;padding:10px 18px;border-radius:8px;font-size:14px;font-weight:600}
+  a.secondary{background:transparent;color:#e8ecf2;border:1px solid rgba(255,255,255,.25)}
+</style>
+</head>
+<body>
+<div class="box">
+  <p class="code">404</p>
+  <h1>This page could not be found</h1>
+  <p>The requested solarran page does not exist or may have been moved. Return to the homepage or browse our solar PV products and support pages.</p>
+  <div class="links">
+    <a href="/solarran/">Back to Home</a>
+    <a class="secondary" href="/solarran/products/">View Products</a>
+    <a class="secondary" href="/solarran/contact/">Contact Us</a>
+  </div>
+</div>
+</body>
+</html>

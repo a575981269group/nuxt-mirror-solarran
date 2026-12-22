@@ -11,6 +11,12 @@
     .replace(/\s(srcset|sizes|data-srcset|data-src|data-original|data-lazy-src)="[^"]*"/gi, '')
     .replace(/__([A-Z]+)__/g, function (m, k) { return map[k] != null ? map[k] : ''; }); }
   function abs(u) { return u && u.indexOf('/') === 0 ? C.origin + u : u; }
+  var FALLBACK_IMG = 'https://sitev3.cdnfile.io/logo/170.png';
+  function clamp(text, max, tail) {
+    text = String(text == null ? '' : text).trim();
+    if (text.length <= max) return text;
+    return text.slice(0, max - (tail || '…').length).replace(/[\s,;:.-]+$/, '') + (tail || '…');
+  }
 
   function fetchJSON(url) {
     return fetch(url, { credentials: 'omit' }).then(function (r) {
@@ -31,10 +37,14 @@
           grid.innerHTML = all.map(function (p) {
             return fill(C.cardTpl, {
               HREF: fill(C.urlTpl, { SLUG: p.slug }),
-              IMG: abs(p.cover || ''),
+              IMG: abs(p.cover || (p.gallery && p.gallery[0]) || '') || FALLBACK_IMG,
               TITLE: esc(dec(p.title))
             });
           }).join('');
+          grid.querySelectorAll('img').forEach(function (img) {
+            if (!img.getAttribute('loading')) img.setAttribute('loading', 'lazy');
+            if (!img.getAttribute('alt') || !img.getAttribute('alt').trim()) img.setAttribute('alt', 'Solar product');
+          });
           document.querySelectorAll('.pagination, ul.pagination, .page-numbers').forEach(function (e) { e.remove(); });
           if (C.onReady) C.onReady(grid);
         })
@@ -61,11 +71,21 @@
       if (!n) { n = document.createElement('meta'); n.setAttribute(attr, name); document.head.appendChild(n); }
       n.setAttribute('content', val);
     }
-    m('property', 'og:title', dec(p.title));
+    var canonical = document.querySelector('link[rel="canonical"]');
+    if (!canonical) {
+      canonical = document.createElement('link');
+      canonical.setAttribute('rel', 'canonical');
+      document.head.appendChild(canonical);
+    }
+    canonical.setAttribute('href', location.origin + location.pathname + location.search);
+    m('property', 'og:title', clamp(dec(p.title), 60));
     m('property', 'og:url', location.origin + location.pathname + location.search);
-    if (img) m('property', 'og:image', img);
+    m('property', 'og:image', abs(img) || FALLBACK_IMG);
     var d = document.querySelector('meta[name="description"]');
-    if (d && p.excerpt) d.setAttribute('content', p.excerpt);
+    if (d) {
+      var desc = p.excerpt || p.content || 'Ran Solar supplies monocrystalline and bifacial solar modules, inverters, charge controllers, combiner boxes and related PV accessories for global B2B buyers.';
+      d.setAttribute('content', clamp(desc.replace(/<[^>]*>/g, ' ').replace(/\s+/g, ' '), 160));
+    }
   }
 
   /* 服务端 rewrite 不改变浏览器地址栏，详情 slug 需从路径解析 */
@@ -79,6 +99,7 @@
   }
 
   function loadProduct() {
+    if (!document.querySelector('[data-wp-title], [data-wp-desc], [data-wp-gallery], #wp-catalog')) return;
     var titleEl = document.querySelector('[data-wp-title]');
     /* 列表页既没有 slug 参数也没有详情路径时不执行详情渲染 */
     if (!/[?&]slug=/.test(location.search) && !slugFromPath() && document.getElementById('wp-catalog')) return;
@@ -93,7 +114,8 @@
     if (!slug) { titleEl.textContent = 'Product not found'; return; }
     fetchJSON(API + '/products/' + encodeURIComponent(slug)).then(function (p) {
       titleEl.textContent = dec(p.title);
-      document.title = dec(p.title) + (C.titleSuffix ? ' - ' + C.titleSuffix : '');
+      var suffix = C.titleSuffix ? ' - ' + C.titleSuffix : '';
+      document.title = clamp(dec(p.title) + suffix, 65);
       var img = p.cover || (p.gallery && p.gallery[0]) || '';
       setMeta(abs(img), p);
 
